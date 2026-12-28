@@ -6,9 +6,7 @@ A custom hero for Heroes of the Storm, built from a community hero concept and i
 
 ## Showcase video
 
-<video src="showcase_video.mp4" controls width="100%"></video>
-
-[▶ showcase_video.mp4](showcase_video.mp4) (4 min 27 s, 720p) is a Try Mode demo of Rhy-al's abilities and talents.
+https://github.com/user-attachments/assets/f35ee79f-4a1a-48aa-b80b-7b75ffc74aa2
 
 | | |
 |---|---|
