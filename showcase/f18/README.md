@@ -6,9 +6,8 @@ A custom hero for Heroes of the Storm, built entirely in catalog XML (no Galaxy 
 
 ## Showcase video
 
-<video src="showcase_video.mp4" controls width="100%"></video>
+https://github.com/user-attachments/assets/acb42d47-460a-4063-88fe-ceb8b0b29a8a
 
-[▶ showcase_video.mp4](showcase_video.mp4) (3 min 2 s, 1080p) is a Try Mode demo of F18's abilities and talents.
 
 | | |
 |---|---|
