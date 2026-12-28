@@ -1,6 +1,6 @@
 # Actors: effect FX, targeting guides, sound actors
 
-Actors are the client-side layer: they react to gameplay **events** (`On Terms=`) and never change game state. A broken actor fails silently, so wire each one by copying a Blizzard actor that already works. The worked example of every pattern below is `HeroesOfTheStorm_TryMode2.0/(10)trymemode.stormmap/base.stormdata/Mods/GameData/Twilight/TwilightArtData.xml` (custom hero, verified in game).
+Actors are the client-side layer: they react to gameplay **events** (`On Terms=`) and never change game state. A broken actor fails silently, so wire each one by copying a Blizzard actor that already works. The worked example of every pattern below is `HeroesOfTheStorm_TryMode2.0/(10)trymemode.stormmap/base.stormdata/Mods/GameData/TwilightMod/TwilightData.xml` (custom hero, verified in game).
 
 ## Events and hosts
 

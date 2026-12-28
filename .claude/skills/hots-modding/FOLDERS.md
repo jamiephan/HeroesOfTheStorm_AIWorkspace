@@ -19,6 +19,8 @@ Each mod layer overrides and extends the layers below it:
 
 ## Inside a `.stormmod`
 
+As extracted. To build one yourself, see [STORMMOD.md](STORMMOD.md).
+
 ```
 <name>.stormmod/
   documentinfo                   XML <DocInfo>: Dependencies (e.g. bnet:...Data Mod..., file:Mods/HeroesData.StormMod), Flags

@@ -46,7 +46,7 @@ ffmpeg -i in.wav -c:a adpcm_ima_wav -ar 48000 -ac 1 -block_size 256 -map_metadat
 ffmpeg -i in.wav -c:a libvorbis -q:a 5 -ar 44100 [-ac 1] out.ogg                                                                # VO, music
 ```
 
-- **Registration.** In a map, a new CSound only plays if it is defined in the map's own `GameData/SoundData.xml`. A CSound in an included `Mods/GameData/` catalog loads, passes lint, and stays silent. This was the cause of total silence. See skill `trymode-modding`, section 1.
+- **Registration.** In Try Mode, a new CSound only plays if it is defined in the map's own `GameData/SoundData.xml`. A CSound in an included `Mods/GameData/` catalog, or in any file of a `.stormmod` loaded through `Includes.xml`, loads, passes lint, and stays silent. Sound files themselves can live in the mod. This was the cause of total silence. See skill `trymode-modding`, section 1.
 - **Reference.** XML points at a file through `<AssetArray File="Assets\Sounds\...\X.wav" FacialGroup="" />` on a CSound that inherits from an `_FX_Hero_*` parent. VO is stored in `<locale>.stormassets/.../sounds/` and referenced as `LocalizedData\Sounds\VO\...`.
 - **Loudness.** Aim for Blizzard's SFX mean of about -10 dB. Raw synthesized sound comes out much quieter.
 

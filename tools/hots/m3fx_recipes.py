@@ -3,7 +3,7 @@ by hero name and palette. Use them as a starting kit or as worked examples of ea
 
     import m3fx_recipes as R          # inside `tools/hots/m3.sh run <script>`
     R.configure('MyHero', effects_dir, blend_dir=None, palette={'pink': (1, .6, .2)})
-    paths = R.build_kit()             # 12 effects -> <effects_dir>/Storm_FX_MyHero_<Suffix>/<...>.m3
+    paths = R.build_kit()             # 12 effects -> <effects_dir>/Storm_FX_MyHero_Base_<Suffix>/<...>.m3
     m3fx.verify(paths)
 
 Textures: texture keys (ArcTrail, Star, Mote, Ring, Sigil, Shell, Smoke, Slash, Crescent, Streak) resolve to
@@ -29,7 +29,7 @@ def configure(hero, out, blend_dir=None, palette=None):
 
 def _fx(suffix):
     h = _cfg['hero']
-    return FX('Storm_FX_%s_%s' % (h, suffix), tex='Assets/Textures/Storm_FX_%s_%%s.dds' % h,
+    return FX('Storm_FX_%s_Base_%s' % (h, suffix), tex='Assets/Textures/Storm_FX_%s_%%s.dds' % h,
               out=_cfg['out'], blend_dir=_cfg['blend_dir'])
 
 

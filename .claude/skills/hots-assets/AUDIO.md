@@ -1,6 +1,6 @@
 # Audio: authoring, CSound fields, debugging silence
 
-Read this when synthesizing new sounds, filling in a CSound beyond the minimum, or when a sound does not play. The format, encode commands and the registration rule are in [SKILL.md](SKILL.md#audio-ogg-wav). Tool: `tools/hots/sfx.py` (stdlib synthesis primitives, `write()` normalises and encodes in game format, `hero_kit()` = a full 17-sound kit). Worked example in game: Twilight's CSounds in the Try Mode map's `GameData/SoundData.xml` (block between `Twilight BEGIN`/`END` markers) and the CActorSounds that play them in `HeroesOfTheStorm_TryMode2.0/(10)trymemode.stormmap/base.stormdata/Mods/GameData/Twilight/TwilightArtData.xml`.
+Read this when synthesizing new sounds, filling in a CSound beyond the minimum, or when a sound does not play. The format, encode commands and the registration rule are in [SKILL.md](SKILL.md#audio-ogg-wav). Tool: `tools/hots/sfx.py` (stdlib synthesis primitives, `write()` normalises and encodes in game format, `hero_kit()` = a full 17-sound kit). Worked example: Twilight. Her CSounds are in the Try Mode map's `GameData/SoundData.xml`, between the `Twilight BEGIN`/`END` markers. The CActorSounds that play them, with the same ids, are in `HeroesOfTheStorm_TryMode2.0/(10)trymemode.stormmap/base.stormdata/Mods/GameData/TwilightMod/TwilightData.xml`. The files are in `MAP/base.stormassets/Assets/Sounds/Heroes/Twilight_Base/`. File naming follows `hots-modding` → STORMMOD.md.
 
 ## Synthesis (stdlib only, no numpy)
 

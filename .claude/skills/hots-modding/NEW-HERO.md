@@ -13,7 +13,7 @@ Work through the steps in order. Each step is done when every id it introduces r
 
 ## B. A hero
 
-1. **Mod skeleton.** Copy these from `heromods/alarak.stormmod`:
+1. **Mod skeleton.** Copy these from `heromods/alarak.stormmod` (the minimum set, binary header files and asset layout: [STORMMOD.md](STORMMOD.md)):
    - `documentinfo`, which depends on `bnet:Heroes of the Storm (Data Mod)/0.0/999,file:Mods/HeroesData.StormMod`.
    - `componentlist.stormcomponents`.
    - `triggers`, with the Library Id changed.
@@ -31,7 +31,12 @@ Work through the steps in order. Each step is done when every id it introduces r
    - A `CValidatorPlayerTalent` wherever the talent changes logic.
    - A slot in `CHero/TalentTreeArray Talent= Tier="1..7" Column=`. Look at Alarak for the column count each tier usually has.
 6. **Hero.** Add `CHero id="<Id>"` with `AttributeId` (4 characters, unique), `Role`/`RolesMultiClass`, `Melee`, `HeroAbilArray` (Abil + Button, flags `ShowInHeroSelect`/`Heroic`/`Trait`), `HeroicAbilArray`, `TalentTreeArray`, `LevelScalingArray` (use 0.04 per level for life, regen and damage entries), `DefaultMount`, `AllowedMountCategoryArray`, `Ratings`, `Difficulty`, `ReleaseDate`, `TalentAIBuildsArray`, `SkinArray`/`VariationArray`. Anything you leave out comes from `##id##` defaults. Those include **texture paths** (`UI_targetportrait_Hero_##id##.dds`, `storm_ui_ingame_heroselect_btn_##id##.dds`, ...). Either provide those textures or override the fields.
-7. **Art.** In `gamedata/<id>skindata/`, add a `CActorUnit id="Hero<Id>" parent="StormHeroStandard"` with its `On` events, a `CModel default="1"` common model with `RequiredAnims`, and `CSkin` entries for skins and tints. Then per ability, following [ACTORS.md](ACTORS.md): its FX actors, a **targeting guide or range splat** (none appears without one), and its sound actors. Sound and VO data go in `<id>sounddata/`. Complete example: `HeroesOfTheStorm_TryMode2.0/(10)trymemode.stormmap/base.stormdata/Mods/GameData/Twilight/TwilightArtData.xml`.
+7. **Art**, split the way Alarak does it (file names: [STORMMOD.md](STORMMOD.md#naming-follow-alarak)):
+   - In `<Id>Data.xml`, next to the gameplay data: the `CActorUnit id="Hero<Id>" parent="StormHeroStandard"` with its `On` events, plus per ability, following [ACTORS.md](ACTORS.md), its FX actors, a **targeting guide or range splat** (none appears without one), and its sound actors.
+   - In `<Id>SkinData/<Id>BaseData/<Id>BaseData.xml`: the `CModel` entries (a `CModel default="1"` common model with `RequiredAnims`), plus `CSkin` entries for skins and tints.
+   - In `<Id>SoundData/<Id>BaseSoundData.xml`: the `CSound` entries. For a mod tested through Try Mode they must go in the map's `SoundData.xml` instead (`trymode-modding` §3).
+
+   Complete example: Twilight, at `HeroesOfTheStorm_TryMode2.0/(10)trymemode.stormmap/base.stormdata/Mods/GameData/TwilightMod/`.
 8. **Galaxy library** (only if the data can't express the logic). Write `lib<id>.galaxy` and `lib<id>_h.galaxy` following the shape in [XML-GALAXY.md](XML-GALAXY.md):
    - The Increment/Decrement count functions, wired up through `InitializerFunction`/`DestructionFunction`.
    - Triggers driven by dummy effects.
@@ -46,7 +51,7 @@ Work through the steps in order. Each step is done when every id it introduces r
 12. **Registration.** Put these inside your own mod so the original files stay untouched (catalog merge appends):
     - `<CConfig id="Config"><HeroArray value="<Id>"/></CConfig>` adds the hero to the roster.
     - Add mounts with `MountArray` if needed.
-    - Loading: heroesdata's `includes.xml` can't be edited (and lives in read-only `mods/`). Load the mod through a map's own `base.stormdata/Includes.xml` instead. For testing that's Try Mode 2.0: copy the mod to `<HotS install>/mods/` and add `<Path value="Mods/<Name>.StormMod"/>`. See the **`trymode-modding`** skill.
+    - Loading: heroesdata's `includes.xml` can't be edited (and lives in read-only `mods/`). Load the mod through a map's own `base.stormdata/Includes.xml` instead. For testing that's Try Mode 2.0: put the unpacked mod folder in `<HotS install>/mods/` and add `<Path value="mods/<name>.stormmod"/>`. See the **`trymode-modding`** skill.
 
 ## Final check
 

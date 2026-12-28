@@ -43,7 +43,7 @@ Point targeting and movement, the two places custom abilities most often go wron
 
 - **Clamped point ability** (dash or blink to the cursor without first walking into range): on the `CAbilEffectTarget` set `Range` (max), `MinimumRange`, `CursorRangeFlags index="ClampMin"` and `index="ClampMax"` to `1`, and `Flags index="RangeUseCasterRadius" value="0"`. Pattern: `HeroGenericSelfTeleportAbility`.
 - **`CEffectCreatePersistent` offsets** run along the vector `OffsetVectorStartLocation` → `OffsetVectorEndLocation` (End defaults to the target point), and **-Y points toward End**: `DeckardLorenadoLaunchPersistent` (Start `OriginPoint`, `Y="-22"`) travels to the target. When Start and End are the same point (Start `TargetPoint` with the default End), the direction is undefined and the effect goes the wrong way. Use Start `CasterPoint`, End `TargetPoint` to offset along the cast direction.
-- **Self-dash**: a `CEffectLaunchMissile` with no `AmmoUnit` launches the caster itself (Lunara's pattern; `TwilightDuskStepLaunch` in `HeroesOfTheStorm_TryMode2.0/(10)trymemode.stormmap/base.stormdata/Mods/GameData/Twilight/TwilightData.xml`).
+- **Self-dash**: a `CEffectLaunchMissile` with no `AmmoUnit` launches the caster itself (Lunara's pattern; `TwilightDuskStepLaunch` in `HeroesOfTheStorm_TryMode2.0/(10)trymemode.stormmap/base.stormdata/Mods/GameData/TwilightMod/TwilightData.xml`).
 
 Actor `On` events (`Terms` = trigger message plus `;` conditions, `Send` = actor message) and the FX, targeting-guide and sound actors they create: [ACTORS.md](ACTORS.md).
 

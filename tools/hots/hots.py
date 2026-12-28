@@ -1005,10 +1005,11 @@ def cmd_lint(data, a):
     for p in data.ix.mod_missing.get(wr, []):
         add("ERROR", wr + "/base.stormdata/gamedata.xml", f"listed catalog does not exist: {p}")
     files = data.ix.mod_files.get(wr, [])
+    listed = {os.path.normcase(os.path.normpath(f)) for f in files}   # paths in gamedata.xml are lowercased
     gd = os.path.join(work, "base.stormdata", "gamedata")
     for dp, _, fns in os.walk(gd):
         for fn in fns:
-            if fn.lower().endswith(".xml") and rel(os.path.join(dp, fn)) not in files:
+            if fn.lower().endswith(".xml") and os.path.normcase(os.path.normpath(rel(os.path.join(dp, fn)))) not in listed:
                 add("WARN", rel(os.path.join(dp, fn)), "catalog file is not listed in base.stormdata/gamedata.xml (will not load)")
     for rf in files:
         try:

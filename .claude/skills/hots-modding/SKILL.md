@@ -1,6 +1,6 @@
 ---
 name: hots-modding
-description: Heroes of the Storm / SC2-engine data in mods/. Use when locating or explaining hero, unit, ability, talent, effect, behavior or actor data; reading catalog XML or Galaxy trigger code; wiring ability FX, targeting guides or sound actors; navigating the .stormmod folder layout; or authoring a new hero or unit.
+description: Heroes of the Storm / SC2-engine data in mods/. Use when locating or explaining hero, unit, ability, talent, effect, behavior or actor data; reading catalog XML or Galaxy trigger code; wiring ability FX, targeting guides or sound actors; navigating or packaging a .stormmod folder; or authoring a new hero or unit.
 ---
 
 # HotS modding
@@ -13,6 +13,7 @@ Pick the reference that matches the task:
 - **How the data works**: catalog XML (entries, inheritance, links, consts, strings) and Galaxy script (libraries, triggers, how XML and Galaxy hook into each other): [XML-GALAXY.md](XML-GALAXY.md)
 - **Actors**: effect FX, targeting guides and range splats, sound actors, and isolating an actor that does nothing in game: [ACTORS.md](ACTORS.md)
 - **Creating a new hero or unit**, as an ordered checklist: [NEW-HERO.md](NEW-HERO.md)
+- **Packaging work as its own `.stormmod`** (minimum files, catalog loading, asset paths, where it must live, moving content out of a map): [STORMMOD.md](STORMMOD.md)
 
 ## Tracing an entry
 

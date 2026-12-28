@@ -34,7 +34,7 @@ Run all `npm` commands from `HeroesOfTheStorm_TryMode2.0/`. Below, `MAP` means `
    Mimic files are excluded because they deliberately reference ids from brawl and co-op mods that Try Mode doesn't load. That produces thousands of harmless hits. Anything above the baseline is yours. Reaching the baseline proves only that references resolve (blind spots: `hots-lint`).
 5. Test it (section 4).
 
-**The exception: new `CSound` entries go in `BSD/GameData/SoundData.xml`.** A CSound in an included `Mods/GameData` catalog loads without error and passes lint, but it never registers, so it stays silent even when it points at a Blizzard file (confirmed in game 2026-12-28 by moving one CSound). Every other type works from `Mods/`, including `CActorSound`s that play a CSound defined in `SoundData.xml`. Keep the CSounds in their own source file and have your deploy step rewrite a marked block in `SoundData.xml` idempotently (`tools/hots/heroinstall.py` does this from a `map_sounds` file). `build:xml` doesn't touch that file. Encoding and CSound fields: `hots-assets` → AUDIO.md.
+**The exception: new `CSound` entries go in `BSD/GameData/SoundData.xml`.** A CSound anywhere else loads without error and passes lint, but it never registers, so it stays silent even when it points at a Blizzard file. That includes an included `Mods/GameData` catalog and **any file of a `.stormmod` loaded through `Includes.xml`**, whether it's the mod's `GameData/SoundData.xml` or an Alarak-style listed `<Id>SoundData/...` file. `preload.xml` entries don't change this. All of this was confirmed in game on 2026-12-28 with Twilight, by A/B tests. Every other type works from `Mods/` and from such a mod, including `CActorSound`s that play a CSound defined in `SoundData.xml`. Keep the CSounds in their own source file and have your deploy step rewrite a marked block in `SoundData.xml` idempotently (`tools/hots/heroinstall.py` does this from a `map_sounds` file). `build:xml` doesn't touch that file. Encoding and CSound fields: `hots-assets` → AUDIO.md.
 
 Your files in `Mods/GameData/<YourMod>/` are **git-ignored** (`.gitignore` ignores `Mods/GameData/*` except the tracked HeroesMod files). They won't show up in `git status`, so use `git add -f` if they should be committed. `GameData.xml` is tracked, so a rebuild shows up as a diff.
 
@@ -44,13 +44,15 @@ Put a file under `MAP/base.stormassets/` at exactly the path the XML references,
 
 ## 3. Installing a custom hero
 
-### Into the map (no install-folder access needed)
+### Into the map (the preferred way; no install-folder access needed)
+
+The user prefers this over a separate `.stormmod`: everything stays in the Try Mode clone.
 
 | What | Where | Note |
 |---|---|---|
-| Catalog XML | `BSD/Mods/GameData/<Mod>/*.xml` | `build:xml`, or append the `<Catalog path>` lines to `GameData.xml` yourself |
+| Catalog XML | `BSD/Mods/GameData/<Hero>Mod/`, using Alarak's file names: `<Hero>Data.xml` (data and all actors), `<Hero>SkinData/<Hero>BaseData/<Hero>BaseData.xml` (CModels), `ConfigData.xml` (roster entry) | then `npm run build:xml`, which lists every XML under `BSD/Mods/` recursively. Naming table: `hots-modding` → STORMMOD.md |
 | New `CSound`s | marked block in `BSD/GameData/SoundData.xml` | section 1 |
-| Textures, models, effects, sounds | `MAP/base.stormassets/Assets/...` | section 2 |
+| Textures, models, effects, sounds | `MAP/base.stormassets/Assets/...` with Alarak-style names (`Sounds/Heroes/<Hero>_Base/`, `Storm_FX_<Hero>_Base_*`, `Storm_Hero_<Hero>_Base`) | section 2 |
 | Strings | merged by key into `MAP/enus.stormdata/LocalizedData/GameStrings.txt` | keep UTF-8 with BOM and CRLF line endings |
 | Hero registration | `<CConfig id="Config"><HeroArray value="<Hero>"/></CConfig>` in your XML | without it the hero isn't selectable |
 
@@ -60,9 +62,13 @@ What a first custom hero is easily shipped without, so check before the first te
 
 ### As a separate `.stormmod` in the install
 
+Use this only when the user asks for it: Twilight was moved back into the map at the user's request on 2026-12-28. Build the mod by `hots-modding` → STORMMOD.md. If the hero was first installed into the map, remove the map-side copy at the same time (it lists what).
+
 1. Lint it first (`hots-lint`).
-2. Copy it to `<HotS install>/mods/<name>.stormmod`. That's outside the workspace, so confirm with the user first.
-3. Add `<Path value="Mods/<name>.stormmod"/>` to `BSD/Includes.xml` (`<Includes id="Mods/HeroesData.StormMod">`). The commented-out lines there list every built-in mod. Uncommenting one loads it, but some crash Try Mode.
+2. Put the unpacked folder at `<HotS install>/mods/<name>.stormmod` (create `mods/` if missing). That's outside the workspace, so confirm with the user first.
+3. Add `<Path value="mods/<name>.stormmod"/>` to `BSD/Includes.xml` (`<Includes id="Mods/HeroesData.StormMod">`). Do this in the same step as 2: a line pointing at a missing mod can break the map loading. The commented-out lines there list every built-in mod. Uncommenting one loads it, but some crash Try Mode.
+4. Put the mod's **CSounds in a marked block in `BSD/GameData/SoundData.xml`** (section 1). The mod's own CSounds are ignored. The `.wav` files and the `CActorSound`s stay in the mod, which plays them fine. Linting the mod alone reports its sound actors as "exists only as actor" (info), because the CSounds it uses live in the map.
+5. Restart the game. Confirmed working 2026-12-28 with Twilight: a hand-built folder mod with a `stormdoc.py` header, catalogs, strings and assets, plus only its CSound block in the map. `Includes.xml` is tracked, so the line shows up in `git status`.
 
 ## 4. Testing in game
 

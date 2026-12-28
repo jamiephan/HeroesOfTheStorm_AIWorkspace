@@ -159,32 +159,32 @@ def write(sounds, out_dir, raw_dir=None):
 
 
 def hero_kit(P):
-    """Twilight's kit (starlight blade fighter) with names <P>_<Sound>: basic attack swings + impacts, a cone swipe,
+    """Twilight's kit (starlight blade fighter) with Alarak-style names <P>_<Ability>_<Event>NN (put them in Assets/Sounds/Heroes/<P>_Base/): basic attack swings + impacts, a cone swipe,
     shield on/off, dash, debuff mark, a 3 s tiered charge, two slam sizes, vanish and strike. Reseeds the RNG."""
     seed(7)
     s = {
-        P + '_Swipe01': mix(whoosh(0.34, 700, 4200, ring=2300), sparkle(0.34, 6, start=0.08, seed=11)),
-        P + '_Swipe02': mix(whoosh(0.32, 600, 3800, ring=2050), sparkle(0.32, 6, start=0.08, seed=12)),
-        P + '_Attack01': whoosh(0.20, 900, 3000, gain=0.8),
-        P + '_Attack02': whoosh(0.22, 800, 2600, gain=0.8),
-        P + '_AttackImpact01': slice_hit(0.22, 1450, seed=21),
-        P + '_AttackImpact02': slice_hit(0.22, 1320, seed=22),
-        P + '_SwipeImpact01': mix(slice_hit(0.35, 1720, seed=31), sparkle(0.35, 5, start=0.02, seed=32)),
-        P + '_SwipeImpact02': mix(slice_hit(0.35, 1610, seed=33), sparkle(0.35, 5, start=0.02, seed=34)),
-        P + '_Veil': mix(chime(0.9, [523.3, 659.3, 784.0, 1046.5], decay=2.5, trem=0.4), whoosh(0.4, 300, 1500, gain=0.4), sparkle(0.9, 10, seed=41)),
-        P + '_VeilEnd': mix(glass_fall(0.7, 1568, 784, gain=0.5), sparkle(0.7, 8, seed=42), whoosh(0.3, 1200, 3000, gain=0.25)),
-        P + '_DuskStep': mix(whoosh(0.38, 350, 2400, gain=1.0), chime(0.38, [1318.5, 1975.5], decay=8, gain=0.3), sparkle(0.38, 5, seed=51)),
-        P + '_Mark': chime(0.3, [1760, 2637], decay=12, gain=0.45),
+        P + '_Swipe_Launch01': mix(whoosh(0.34, 700, 4200, ring=2300), sparkle(0.34, 6, start=0.08, seed=11)),
+        P + '_Swipe_Launch02': mix(whoosh(0.32, 600, 3800, ring=2050), sparkle(0.32, 6, start=0.08, seed=12)),
+        P + '_Attack_Launch01': whoosh(0.20, 900, 3000, gain=0.8),
+        P + '_Attack_Launch02': whoosh(0.22, 800, 2600, gain=0.8),
+        P + '_Attack_Impact01': slice_hit(0.22, 1450, seed=21),
+        P + '_Attack_Impact02': slice_hit(0.22, 1320, seed=22),
+        P + '_Swipe_Impact01': mix(slice_hit(0.35, 1720, seed=31), sparkle(0.35, 5, start=0.02, seed=32)),
+        P + '_Swipe_Impact02': mix(slice_hit(0.35, 1610, seed=33), sparkle(0.35, 5, start=0.02, seed=34)),
+        P + '_Veil_Launch01': mix(chime(0.9, [523.3, 659.3, 784.0, 1046.5], decay=2.5, trem=0.4), whoosh(0.4, 300, 1500, gain=0.4), sparkle(0.9, 10, seed=41)),
+        P + '_Veil_End01': mix(glass_fall(0.7, 1568, 784, gain=0.5), sparkle(0.7, 8, seed=42), whoosh(0.3, 1200, 3000, gain=0.25)),
+        P + '_DuskStep_Launch01': mix(whoosh(0.38, 350, 2400, gain=1.0), chime(0.38, [1318.5, 1975.5], decay=8, gain=0.3), sparkle(0.38, 5, seed=51)),
+        P + '_DuskMarks_Impact01': chime(0.3, [1760, 2637], decay=12, gain=0.45),
         # 3 s charge with a rising chime at each tier step (1 s, 2 s) to match the growing sigil
-        P + '_SlamCharge': mix(charge(3.0),
+        P + '_EclipseSlam_Loop01': mix(charge(3.0),
             offset(chime(0.9, [659.3, 987.8, 1318.5], decay=4, gain=0.5), 1.0),
             offset(chime(0.9, [784.0, 1174.7, 1568.0, 2349.3], decay=3.5, gain=0.6), 2.0),
             sparkle(3.0, 18, start=0.3, seed=61)),
-        P + '_SlamImpact': mix(boom(1.1), whoosh(0.25, 400, 2000, gain=0.5), sparkle(1.1, 8, seed=62)),
-        P + '_SlamImpactBig': mix(boom(1.5), offset(boom(1.2), 0.04), whoosh(0.3, 300, 2400, gain=0.6),
+        P + '_EclipseSlam_Impact01': mix(boom(1.1), whoosh(0.25, 400, 2000, gain=0.5), sparkle(1.1, 8, seed=62)),
+        P + '_EclipseSlam_ImpactBig01': mix(boom(1.5), offset(boom(1.2), 0.04), whoosh(0.3, 300, 2400, gain=0.6),
             chime(1.5, [261.6, 392.0, 523.3, 784.0], decay=1.8, trem=0.3, gain=0.45), sparkle(1.5, 16, seed=63)),
-        P + '_Nightfall': mix(list(reversed(whoosh(0.7, 300, 2500, gain=0.8))), chime(1.2, [220, 330, 440.5], decay=2, gain=0.4)),
-        P + '_NightfallStrike': mix(slice_hit(0.4, 1900, seed=71), offset(slice_hit(0.4, 1500, seed=72), 0.1), offset(boom(0.8), 0.1),
+        P + '_Nightfall_Launch01': mix(list(reversed(whoosh(0.7, 300, 2500, gain=0.8))), chime(1.2, [220, 330, 440.5], decay=2, gain=0.4)),
+        P + '_Nightfall_Impact01': mix(slice_hit(0.4, 1900, seed=71), offset(slice_hit(0.4, 1500, seed=72), 0.1), offset(boom(0.8), 0.1),
             chime(0.9, [233.1, 349.2, 466.2], decay=3, gain=0.35), sparkle(0.9, 8, seed=73)),
     }
     return s
