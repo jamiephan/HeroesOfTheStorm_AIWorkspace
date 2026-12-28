@@ -6,7 +6,8 @@ A custom hero for Heroes of the Storm, built entirely in catalog XML (no Galaxy 
 
 ## Showcase video
 
-https://github.com/jamiephan/HeroesOfTheStorm_AIWorkspace/blob/main/showcase/twilight/showcase_video.mp4
+https://github.com/user-attachments/assets/97037107-c96f-44a5-bcce-d49cc48a6f33
+
 
 | | |
 |---|---|
