@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(/mods/**)",
+      "Write(/mods/**)",
+      "NotebookEdit(/mods/**)"
+    ]
+  }
+}
