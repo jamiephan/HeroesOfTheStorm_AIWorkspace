@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## HARD RULE: `mods/` is read-only
 
-**Never create, edit, move, rename, or delete anything under `mods/`.** This applies to every tool: Edit/Write, and shell commands (`sed -i`, `>`/`>>` redirects, `mv`, `rm`, `cp` into it, `touch`, `git checkout`, archive extraction, formatters, and so on). It is the reference copy of the extracted game data and there is no backup or version control. If a task needs modified files, copy them to a folder **outside** `mods/` (for example `D:\heroes-assets\work\`) and change the copy. Scripts and output files also go outside `mods/`. If a request would require writing into `mods/`, stop and ask the user first.
+**Never create, edit, move, rename, or delete anything under `mods/`.** This applies to every tool: Edit/Write, and shell commands (`sed -i`, `>`/`>>` redirects, `mv`, `rm`, `cp` into it, `touch`, `git checkout`, archive extraction, formatters, and so on). It is the reference copy of the extracted game data and there is no backup or version control. If a task needs modified files, copy them to a folder **outside** `mods/` (for example `work/`) and change the copy. Scripts and output files also go outside `mods/`. If a request would require writing into `mods/`, stop and ask the user first.
 
 ## What this is
 

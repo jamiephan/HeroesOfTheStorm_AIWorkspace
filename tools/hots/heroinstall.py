@@ -20,7 +20,7 @@ Never writes under mods/.
 """
 import os, sys, shutil, re, json
 
-ROOT = 'D:/heroes-assets'
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')).replace('\\', '/')   # repo root
 DEFAULT_MAP = ROOT + '/HeroesOfTheStorm_TryMode2.0/(10)trymemode.stormmap'
 
 

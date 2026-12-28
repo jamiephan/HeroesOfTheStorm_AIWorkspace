@@ -1,5 +1,5 @@
 """Pillow texture toolkit for custom HotS content. Run scripts that import it with the venv:
-    tools/.venv/Scripts/python -I my_textures.py      (and sys.path.insert(0, 'D:/heroes-assets/tools/hots'))
+    tools/.venv/Scripts/python -I my_textures.py      (and sys.path.insert(0, 'tools/hots'))
 
     import texkit as T
     b = T.Batch(png_dir, dds_dir)                     # collects PNG previews, encodes them with tex.py at the end
@@ -18,7 +18,7 @@ import os, sys, math, random, subprocess
 from PIL import Image, ImageDraw, ImageFilter, ImageChops
 
 TEX = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tex.py')
-REF = 'D:/heroes-assets/mods/heroes.stormmod/base.stormassets/assets/textures/'
+REF = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'mods', 'heroes.stormmod/base.stormassets/assets/textures/')
 
 
 class Batch:

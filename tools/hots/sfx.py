@@ -1,6 +1,6 @@
 """Synthesize sound effects (stdlib only) and encode them the way HotS ships its own SFX.
 
-    import sys; sys.path.insert(0, 'D:/heroes-assets/tools/hots'); import sfx     # -I drops the script dir from sys.path
+    import sys; sys.path.insert(0, 'tools/hots'); import sfx     # -I drops the script dir from sys.path
     sfx.seed(7)                                                  # noise generators share one seeded RNG: same calls -> same bytes
     hit = sfx.mix(sfx.slice_hit(0.3, 1500), sfx.sparkle(0.3, 5, seed=2))
     sfx.write({'MyHero_Hit01': hit}, out_dir)                     # -> out_dir/MyHero_Hit01.wav

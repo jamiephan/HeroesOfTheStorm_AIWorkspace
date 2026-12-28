@@ -9,7 +9,7 @@ description: Check a HotS mod built outside mods/ for broken references before t
 python -I tools/hots/hots.py lint <path/to/work/name.stormmod> [-v]
 ```
 
-Run it from `D:\heroes-assets`. The tool reads the work mod plus the indexed `mods/` data, and never writes anything. It exits with code 1 if there are errors. `-v` also lists INFO lines, mostly "this id also exists in the game data, so yours merges into or overrides it", which matters when you didn't intend to override something.
+Run it from the repo root. The tool reads the work mod plus the indexed `mods/` data, and never writes anything. It exits with code 1 if there are errors. `-v` also lists INFO lines, mostly "this id also exists in the game data, so yours merges into or overrides it", which matters when you didn't intend to override something.
 
 ## What it checks
 

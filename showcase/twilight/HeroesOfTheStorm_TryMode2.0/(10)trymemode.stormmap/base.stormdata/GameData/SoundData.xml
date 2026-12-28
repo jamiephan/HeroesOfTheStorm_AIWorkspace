@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<Catalog>
+    <CSound id="LadyofThorns_HeroSlain">
+        <AssetArray index="2" TemplateParam="LadyofThorns_HeroSlain03"/>
+        <AssetArray index="3" removed="1"/>
+    </CSound>
+    <!-- Twilight BEGIN (CSounds for Mods/GameData/TwilightMod: Try Mode registers CSounds only from this file; the .wav files are in base.stormassets/Assets/Sounds/Heroes/Twilight_Base) -->
+    <CSound id="TwilightVeilLaunchSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Veil_Launch01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="TwilightAttackLaunchSound" parent="_FX_Hero_Attack_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Attack_Launch01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Attack_Launch02.wav" FacialGroup="" />
+        <Select value="Random" />
+    </CSound>
+    <CSound id="TwilightSwipeLaunchSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Swipe_Launch01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Swipe_Launch02.wav" FacialGroup="" />
+        <Select value="Random" />
+    </CSound>
+    <CSound id="TwilightAttackImpactSound" parent="_FX_Hero_Attack_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Attack_Impact01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Attack_Impact02.wav" FacialGroup="" />
+        <Select value="Random" />
+    </CSound>
+    <CSound id="TwilightSwipeImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Swipe_Impact01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Swipe_Impact02.wav" FacialGroup="" />
+        <Select value="Random" />
+    </CSound>
+    <CSound id="TwilightVeilEndSound" parent="_FX_Hero_Spell_End">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Veil_End01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="TwilightEclipseSlamImpactBigSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_EclipseSlam_ImpactBig01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="TwilightNightfallImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Nightfall_Impact01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="TwilightDuskStepLaunchSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_DuskStep_Launch01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="TwilightDuskMarksImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_DuskMarks_Impact01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="TwilightEclipseSlamLoopSound" parent="_FX_Hero_Spell_Loop">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_EclipseSlam_Loop01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="TwilightEclipseSlamImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_EclipseSlam_Impact01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="TwilightNightfallLaunchSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\Twilight_Base\Twilight_Nightfall_Launch01.wav" FacialGroup="" />
+    </CSound>
+    <!-- Twilight END -->
+</Catalog>

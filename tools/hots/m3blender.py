@@ -64,7 +64,8 @@ def load(path, anims=()):
 def export(ob, path, **opts):
     mod = _enable()
     exp_mod = sys.modules[ADDON + ".io_m3_export"]
-    if os.path.abspath(path).replace("\\", "/").lower().find("/heroes-assets/mods/") >= 0:
+    mods = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "mods")
+    if os.path.abspath(path).replace("\\", "/").lower().startswith(os.path.abspath(mods).replace("\\", "/").lower() + "/"):
         raise SystemExit("refusing to write inside mods/ (read-only)")
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     bpy.context.view_layer.objects.active = ob

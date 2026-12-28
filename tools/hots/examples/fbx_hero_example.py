@@ -24,7 +24,7 @@ SRC, OUT = args[0], args[1]
 BLEND = args[2] if len(args) > 2 else None
 HEIGHT = 3.0
 TEX = 'Assets/Textures/Storm_Hero_Twilight_'
-TPL = 'D:/heroes-assets/mods/heroes.stormmod/base.stormassets/assets/units/heroes/storm_hero_alarak_base/storm_hero_alarak_base.m3'
+TPL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'mods', 'heroes.stormmod/base.stormassets/assets/units/heroes/storm_hero_alarak_base/storm_hero_alarak_base.m3')
 P = 'TwilightCAT'
 
 

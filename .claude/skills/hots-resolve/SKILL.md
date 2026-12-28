@@ -5,7 +5,7 @@ description: Get actual HotS values from mods/ data. Use when asked for a number
 
 # Resolving HotS data
 
-Use `tools/hots/hots.py` to get values. Don't work them out by hand: the tool applies the engine's rules (load order, `parent=` and class-default inheritance, field merging, `removed="1"`, `##id##`/`<?token?>` substitution, prefix-math consts). Run it from `D:\heroes-assets` with `python -I`. It only reads `mods/`. The first run builds `.cache/hots-index.pickle` (about 20 s), and later runs take 1–5 s.
+Use `tools/hots/hots.py` to get values. Don't work them out by hand: the tool applies the engine's rules (load order, `parent=` and class-default inheritance, field merging, `removed="1"`, `##id##`/`<?token?>` substitution, prefix-math consts). Run it from the repo root with `python -I`. It only reads `mods/`. The first run builds `.cache/hots-index.pickle` (about 20 s), and later runs take 1–5 s.
 
 ```bash
 H="python -I tools/hots/hots.py"

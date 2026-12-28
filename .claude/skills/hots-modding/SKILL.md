@@ -5,7 +5,7 @@ description: Heroes of the Storm / SC2-engine data in mods/. Use when locating o
 
 # HotS modding
 
-`mods/` holds the extracted Heroes of the Storm game data. HotS runs on the StarCraft II engine. **`mods/` is read-only**: new or modified files go in a working folder outside it (for example `D:\heroes-assets\work\`), and existing files are used only as references to copy from.
+`mods/` holds the extracted Heroes of the Storm game data. HotS runs on the StarCraft II engine. **`mods/` is read-only**: new or modified files go in a working folder outside it (for example `work/`), and existing files are used only as references to copy from.
 
 Pick the reference that matches the task:
 

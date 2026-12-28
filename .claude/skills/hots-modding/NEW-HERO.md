@@ -1,6 +1,6 @@
 # Creating a new hero or unit
 
-All output goes in a working folder **outside `mods/`**, for example `D:\heroes-assets\work\<name>.stormmod\`. Use an existing hero mod as the **template** and copy its file structure, not just its ideas. `heromods/alarak.stormmod` is the reference used below: one Galaxy library, a custom UI panel, talents, skins. For a pet or summon pattern, look at `JunkratRIPTire` in `heromods/junkrat.stormmod`. Pick an internal id (`Myhero`) and a 4-character library Id (`HMYH`) that don't collide with anything already in `mods/`. Grep for both before using them.
+All output goes in a working folder **outside `mods/`**, for example `work/<name>.stormmod/`. Use an existing hero mod as the **template** and copy its file structure, not just its ideas. `heromods/alarak.stormmod` is the reference used below: one Galaxy library, a custom UI panel, talents, skins. For a pet or summon pattern, look at `JunkratRIPTire` in `heromods/junkrat.stormmod`. Pick an internal id (`Myhero`) and a 4-character library Id (`HMYH`) that don't collide with anything already in `mods/`. Grep for both before using them.
 
 Work through the steps in order. Each step is done when every id it introduces resolves to an entry, either one you wrote or one already in `mods/`.
 

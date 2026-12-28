@@ -7,7 +7,7 @@ description: Create or modify HotS binary assets with scripts. Use for .dds/.lvl
 
 Every output goes in a work folder **outside `mods/`**: a Try Mode `base.stormassets/` or a work mod (skill `trymode-modding`). Originals in `mods/` are only read and copied. Game files are stored lowercase, but XML references them in mixed case (`Assets\Textures\Storm_Hero_Alarak_Base_Diff.dds`). Name an override with the **same relative path** as the asset it replaces, or create a new name and point the XML or model at it.
 
-## Toolchain (installed and verified on 2026-12-28)
+## Toolchain (installed and verified)
 
 | Tool | Location | Used for |
 |---|---|---|

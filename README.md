@@ -28,6 +28,7 @@ HeroesOfTheStorm_AIWorkspace/
 │   ├── .venv/                    Python venv with Pillow (git-ignored)
 │   ├── dl/                       downloaded archives and their checksums (git-ignored)
 │   └── tmp/                      scratch output (git-ignored)
+├── showcase/                     finished mods packaged to drag into a Try Mode clone (see showcase/README.md)
 ├── work/                         scratch and backup copies of mods (git-ignored)
 └── .cache/                       hots.py index cache
 ```
@@ -161,5 +162,5 @@ The usual loop:
 
 ## Notes
 
-- Heroes of the Storm and its data belong to Blizzard Entertainment. Extracted game files, and anything built from third-party models or other people's IP, are for local use and must not be redistributed.
+- Heroes of the Storm and its data belong to Blizzard Entertainment. Extracted game files (`mods/`) are for local use and must not be redistributed. Third-party assets, like the model in the Twilight showcase, are included only with the owner's licence and need the attribution given in that showcase's README.
 - Many original heroes use dev codenames as ids, for example `Barbarian` for Sonya and `Wizard` for Li-Ming. `CLAUDE.md` lists them.

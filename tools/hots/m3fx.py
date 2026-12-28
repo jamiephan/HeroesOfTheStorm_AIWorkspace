@@ -19,7 +19,7 @@ from mathutils import Vector, Quaternion
 import m3blender as M
 from io_scene_m3studio import shared
 
-VERSION_REF = 'D:/heroes-assets/mods/heroes.stormmod/base.stormassets/assets/effects/storm_fx_alarak_base_charge_buff/storm_fx_alarak_base_charge_buff.m3'
+VERSION_REF = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'mods', 'heroes.stormmod/base.stormassets/assets/effects/storm_fx_alarak_base_charge_buff/storm_fx_alarak_base_charge_buff.m3')
 DEG = math.pi / 180
 _versions = None
 
