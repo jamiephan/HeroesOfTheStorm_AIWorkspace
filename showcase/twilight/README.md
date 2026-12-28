@@ -6,9 +6,7 @@ A custom hero for Heroes of the Storm, built entirely in catalog XML (no Galaxy 
 
 ## Showcase video
 
-<video src="showcase_video.mp4" controls width="100%"></video>
-
-[▶ showcase_video.mp4](showcase_video.mp4) (2 min 31 s, 1080p) is a Try Mode demo of all her abilities and talents.
+https://github.com/jamiephan/HeroesOfTheStorm_AIWorkspace/blob/main/showcase/twilight/showcase_video.mp4
 
 | | |
 |---|---|
