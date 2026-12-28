@@ -22,6 +22,8 @@ Messages: `AnimPlay`, `Create`, `Create <OtherActorId>` (spawn a second actor), 
 | One-shot (cast, impact) | `StormModelAnimationStyleOneShotUnit` | `OneShotSpellFX` | plays Birth via the BSD bracket, destroys itself |
 | Continuous (buff, channel, trail) | `StormModelAnimationStyleContinuousUnit` | `BuffFX` | Birth → Stand loop → Death; end it with `Send="AnimBracketStop BSD"` |
 
+The `...Unit` parents need a **unit** host. For FX at a **ground point** with no unit (a delayed bomb, a persistent's warning disc, an area search's explosion), use `StormModelAnimationStyleOneShot` / `StormModelAnimationStyleContinuous`. Write the event without `; At Target`, or with `; At Effect`, and leave out unit `HostSiteOps`. Blizzard does this in `KaelthasFlamestrikeWarning` and Abathur's `...SearchArea.Start; At Effect`. F18's Carpet Bombing art was missing until its bomb actors were switched this way.
+
 An actor without `<Model>` uses the `CModel` with its own id. The `.m3` side (Birth/Stand/Death clips, attachment bones): skill **`hots-assets`**.
 
 `HostSiteOps Ops="..."` places the actor on its host:

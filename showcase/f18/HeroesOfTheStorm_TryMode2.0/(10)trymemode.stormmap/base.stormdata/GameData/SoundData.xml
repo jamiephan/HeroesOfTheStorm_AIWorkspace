@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<Catalog>
+    <CSound id="LadyofThorns_HeroSlain">
+        <AssetArray index="2" TemplateParam="LadyofThorns_HeroSlain03"/>
+        <AssetArray index="3" removed="1"/>
+    </CSound>
+    <!-- F18Mod BEGIN (heroinstall.py) -->
+    <!-- F18 BEGIN (CSounds for Mods/GameData/F18Mod: in Try Mode these must be pasted into the map's own GameData/SoundData.xml; the .wav files are in base.stormassets/Assets/Sounds/Heroes/F18_Base) -->
+    <CSound id="F18AttackLaunchSound" parent="_FX_Hero_Attack_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_Attack_Launch01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_Attack_Launch02.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_Attack_Launch03.wav" FacialGroup="" />
+        <Select value="Random" />
+    </CSound>
+    <CSound id="F18AttackImpactSound" parent="_FX_Hero_Attack_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_Attack_Impact01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_Attack_Impact02.wav" FacialGroup="" />
+        <Select value="Random" />
+    </CSound>
+    <CSound id="F18AfterburnerLaunchSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_Afterburner_Launch01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="F18SidewinderLaunchSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_Sidewinder_Launch01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="F18SidewinderImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_Sidewinder_Impact01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="F18StrafingRunLaunchSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_StrafingRun_Launch01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="F18StrafingRunImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_StrafingRun_Impact01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_StrafingRun_Impact02.wav" FacialGroup="" />
+        <Select value="Random" />
+    </CSound>
+    <CSound id="F18BarrelRollLaunchSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_BarrelRoll_Launch01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="F18CarpetBombingLaunchSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_CarpetBombing_Launch01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="F18CarpetBombingImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_CarpetBombing_Impact01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_CarpetBombing_Impact02.wav" FacialGroup="" />
+        <Select value="Random" />
+    </CSound>
+    <CSound id="F18SonicBoomLaunchSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_SonicBoom_Launch01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="F18SonicBoomImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_SonicBoom_Impact01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="F18DeathSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_Hero_Death01.wav" FacialGroup="" />
+    </CSound>
+    <CSound id="F18EngineLoopSound" parent="_FX_Hero_Spell_Loop">
+        <AssetArray File="Assets\Sounds\Heroes\F18_Base\F18_Engine_Loop01.wav" FacialGroup="" />
+        <LoopCount value="-1" />
+        <Volume value="-8.000000,-8.000000" />
+    </CSound>
+    <!-- F18 END -->
+    <!-- F18Mod END -->
+</Catalog>

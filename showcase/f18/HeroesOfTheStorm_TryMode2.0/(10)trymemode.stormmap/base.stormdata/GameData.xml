@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Includes>
+  <Catalog path="Mods/GameData/F18Mod/ConfigData.xml"/>
+  <Catalog path="Mods/GameData/F18Mod/F18Data.xml"/>
+  <Catalog path="Mods/GameData/F18Mod/F18SkinData/F18BaseData/F18BaseData.xml"/>
+  <Catalog path="Mods/GameData/HeroesMod/AbilityMimic.xml"/>
+  <Catalog path="Mods/GameData/HeroesMod/BehaviorMimic.xml"/>
+  <Catalog path="Mods/GameData/HeroesMod/IconGlowing.xml"/>
+  <Catalog path="Mods/GameData/HeroesMod/ModelMimic.xml"/>
+  <Catalog path="Mods/GameData/HeroesMod/PermaAADamage.xml"/>
+  <Catalog path="Mods/GameData/HeroesMod/PermaAASpeed.xml"/>
+  <Catalog path="Mods/GameData/HeroesMod/PermaArmor.xml"/>
+  <Catalog path="Mods/GameData/HeroesMod/PermaMovementSpeed.xml"/>
+  <Catalog path="Mods/GameData/HeroesMod/PermaSpellPower.xml"/>
+  <Catalog path="Mods/GameData/HeroesMod/PermaStatusEffect.xml"/>
+  <Catalog path="Mods/GameData/HeroesMod/TestHero.xml"/>
+  <Catalog path="Mods/GameData/SystemMod/TestSystem.xml"/>
+</Includes>

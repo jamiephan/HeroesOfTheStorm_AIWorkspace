@@ -36,6 +36,7 @@ Each `HeroesOfTheStorm_TryMode2.0` folder holds only that mod's files. All of th
 | Folder | What |
 |---|---|
 | [`twilight/`](twilight/README.md) | Twilight, the Duskblade: a custom Melee Assassin hero with her own model, VFX, sounds, icons and talents |
+| [`f18/`](f18/README.md) | F18, Hornet of the Nexus: a custom Ranged Assassin fighter jet with its own model, VFX, sounds, icons and talents |
 
 ## Compressing a showcase video
 

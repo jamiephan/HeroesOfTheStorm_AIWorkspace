@@ -1,0 +1,189 @@
+﻿DocInfo/Author=Blizzard Entertainment
+DocInfo/DescLong=A wide array of Blizzard Heroes meet and do battle in an epic, galactic arena!
+DocInfo/DescShort=5v5
+DocInfo/HowToPlaySummary00=1-Lane Map
+DocInfo/HowToPlaySummaryHeaderTitle=Try Me Mode
+DocInfo/Name=Try Me Mode
+LoadingScreen/Tip=<sp/>
+MapInfo/Player00/Name=Neutral
+MapInfo/Player01/Name=Player 1
+MapInfo/Player02/Name=Player 2
+MapInfo/Player03/Name=Player 3
+MapInfo/Player04/Name=Player 6
+MapInfo/Player05/Name=Order
+MapInfo/Player06/Name=Chaos
+MapInfo/Player07/Name=Hostile
+MapInfo/Player08/Name=Player 8
+MapInfo/Player09/Name=Player 9
+MapInfo/Player10/Name=Player 10
+MapInfo/Player11/Name=Order
+MapInfo/Player12/Name=Chaos
+MapInfo/Player13/Name=Hostile
+Param/Expression/06B55100=Level ~A~
+Param/Expression/D5756675=Level ~A~
+Param/Value/0159F0CD=Cooldown Remaining:<n/>
+Param/Value/0DFC5BFE=Enemy Hero disabled.
+Param/Value/11FCABBC=Complete Quests
+Param/Value/13638A0B=Enemy Hero changed.
+Param/Value/14D6D78C=Set Level
+Param/Value/1B772179=Total Healing:
+Param/Value/1B9EC8F5=Ally Hero changed.
+Param/Value/1DD1DAE2=Set Game Speed
+Param/Value/2531993C=Minions On
+Param/Value/2A10360B=Calculating...
+Param/Value/3351994B=Slow
+Param/Value/40BAD03B=None
+Param/Value/4717C522=Short cooldowns mode disabled.
+Param/Value/50AC6CC0=<s val="Storm_Damage_Kicker_2"><c val="FFFF00">Life Reset</c></s>
+Param/Value/53F8538D=Ally Hero disabled.
+Param/Value/55B57A74=Top
+Param/Value/586F27A5=<s val="Storm_Damage_Kicker_2"><c val="FFFF00">Life Reset</c></s>
+Param/Value/58880942=Forts are refreshed.
+Param/Value/6910918C=Switch to "Gall"
+Param/Value/70F48DBF=Select Ally Hero
+Param/Value/73D125C6=Fast
+Param/Value/8050D234=Cooldown Remaining:<n/>
+Param/Value/8053B137=Damage Per Second:
+Param/Value/80D135EB=Forts Reset
+Param/Value/8366907A=Normal
+Param/Value/89D34F70=Switch to "Cho"
+Param/Value/8C8838EB=None
+Param/Value/8EE3BB5D=Total Damage:
+Param/Value/90EBF72A=Target Dummy
+Param/Value/9A23A514=Toggle Minions
+Param/Value/9BCD7817=Select Enemy Hero
+Param/Value/A2085E1B=Game speed changed.
+Param/Value/A547A261=Damage Last Second:
+Param/Value/B167ACDF=Healing Dummy
+Param/Value/B40E70D4=Talents are reset
+Param/Value/C711B585=Normal
+Param/Value/CE2070C5=Minions Off
+Param/Value/D23DD11C=Reset Talents
+Param/Value/D76885E8=Faster
+Param/Value/D9424D70=Slower
+Param/Value/DF5AE202=Completing all Quests.  Adding 5 stacks to unlimited Quests.
+Param/Value/E00DC301=Short cooldowns mode enabled.
+Param/Value/E43AD353=Refresh Forts
+Param/Value/E6197E2C=<n/><n/><s val="Storm_Damage_Kicker_2"><c val="FFFF00">Life Restored</c></s>
+Param/Value/EA8300F6=Healing Per Second:
+Param/Value/F83A9144=<s val="Storm_Damage_Kicker_2"><c val="FFFF00">Leashed</c></s>
+Param/Value/FBA73385=Healing Last Second:
+Param/Value/FC829803=Toggle Cooldowns
+UI/ResourceToolTip0=Gold is used to buy items for your Hero.
+Variant001/Desc=The Blue Team versus the Orange Team.
+Variant001/ModeDesc=Players can choose their Heroes.
+Variant001/ModeName=Standard
+Variant001/Name=5v5
+Variant002/ModeDesc=All settings may be customized.
+Variant002/ModeName=Custom
+Hero/Name/F18=F18
+Hero/SortName/F18=F18
+Hero/Title/F18=Hornet of the Nexus
+Hero/Description/F18=A carrier-launched strike fighter that answered a distress call nobody remembers sending. It strafes, it bombs, and it is gone before the smoke clears.
+Hero/Info/F18=Ranged Assassin. Poke with Sidewinder and your Vulcan cannon, lay down Strafing Runs, and Barrel Roll or kick in the Afterburner to stay out of reach.
+Hero/AlternateNameSearchText/F18=F18 F/A-18 Hornet Jet
+Unit/Name/HeroF18=F18
+Unit/Name/F18SidewinderMissile=Sidewinder
+Abil/Name/F18Afterburner=Afterburner
+Abil/Name/F18Sidewinder=Sidewinder
+Abil/Name/F18StrafingRun=Strafing Run
+Abil/Name/F18BarrelRoll=Barrel Roll
+Abil/Name/F18CarpetBombing=Carpet Bombing
+Abil/Name/F18SonicBoom=Sonic Boom
+Button/Name/F18Afterburner=Afterburner
+Button/SimpleDisplayText/F18Afterburner=Activate to gain a burst of Movement Speed
+Button/Tooltip/F18Afterburner=Light the afterburners, gaining <c val="#TooltipNumbers"><d ref="100*Behavior,F18AfterburnerSpeed,MaxStackCount*Behavior,F18AfterburnerSpeed,Modification.UnifiedMoveSpeedFactor"/>%</c> Movement Speed that decays over <c val="#TooltipNumbers"><d ref="Behavior,F18AfterburnerSpeed,Duration"/></c> seconds.<n/><n/>F18 cannot Mount.
+Button/Name/F18Sidewinder=Sidewinder
+Button/SimpleDisplayText/F18Sidewinder=Fire a missile that hits the first enemy
+Button/Tooltip/F18Sidewinder=Fire a Sidewinder missile in the target direction that explodes on the first enemy hit, dealing <c val="#TooltipNumbers"><d ref="Effect,F18SidewinderDamage,Amount"/></c> damage.
+Button/Name/F18StrafingRun=Strafing Run
+Button/SimpleDisplayText/F18StrafingRun=Rake a line with cannon fire, Slowing enemies
+Button/Tooltip/F18StrafingRun=After <c val="#TooltipNumbers"><d ref="Effect,F18StrafingRunPersistent,PeriodicPeriodArray[0]"/></c> seconds, rake a line in the target direction with cannon fire <c val="#TooltipNumbers"><d ref="Effect,F18StrafingRunPersistent,PeriodCount"/></c> times. Each burst deals <c val="#TooltipNumbers"><d ref="Effect,F18StrafingRunDamage,Amount"/></c> damage and Slows enemies by <c val="#TooltipNumbers"><d ref="-Behavior,F18StrafingRunSlow,Modification.UnifiedMoveSpeedFactor*100"/>%</c> for <c val="#TooltipNumbers"><d ref="Behavior,F18StrafingRunSlow,Duration"/></c> seconds.
+Button/Name/F18BarrelRoll=Barrel Roll
+Button/SimpleDisplayText/F18BarrelRoll=Dash and Evade Basic Attacks
+Button/Tooltip/F18BarrelRoll=Roll toward the target point (up to <c val="#TooltipNumbers"><d ref="Abil,F18BarrelRoll,Range"/></c> range) and Evade all Basic Attacks for <c val="#TooltipNumbers"><d ref="Behavior,F18BarrelRollEvade,Duration"/></c> seconds.
+Button/Name/F18CarpetBombing=Carpet Bombing
+Button/SimpleDisplayText/F18CarpetBombing=Drop a line of bombs across an area
+Button/Tooltip/F18CarpetBombing=Call in a bombing run over the target area. After <c val="#TooltipNumbers"><d ref="Effect,F18CarpetBombingBombPersistent,PeriodicPeriodArray[0]"/></c> seconds, <c val="#TooltipNumbers"><d ref="Effect,F18CarpetBombingPersistent,PeriodCount"/></c> bombs fall one after another along the cast direction, each dealing <c val="#TooltipNumbers"><d ref="Effect,F18CarpetBombingDamage,Amount"/></c> damage to enemies near its impact.
+Button/Name/F18SonicBoom=Sonic Boom
+Button/SimpleDisplayText/F18SonicBoom=Break the sound barrier, damaging and Stunning in a cone
+Button/Tooltip/F18SonicBoom=Push past the sound barrier. After <c val="#TooltipNumbers"><d ref="Abil,F18SonicBoom,CastIntroTime"/></c> seconds, unleash a shockwave in a cone that deals <c val="#TooltipNumbers"><d ref="Effect,F18SonicBoomDamage,Amount"/></c> damage and Stuns enemies for <c val="#TooltipNumbers"><d ref="Behavior,F18SonicBoomStun,Duration"/></c> second.
+Button/Name/F18FoxTwo=Fox Two
+Button/SimpleDisplayText/F18FoxTwo=Sidewinder hits on Heroes reduce its cooldown
+Button/Tooltip/F18FoxTwo=Hitting an enemy Hero with Sidewinder reduces its cooldown by <c val="#TooltipNumbers"><d ref="-Effect,F18FoxTwoModifyCooldown,Cost[0].CooldownTimeUse"/></c> seconds.
+Button/Name/F18StrafeFire=Strafe Fire
+Button/SimpleDisplayText/F18StrafeFire=Basic Attacks against Heroes reduce Strafing Run's cooldown
+Button/Tooltip/F18StrafeFire=Basic Attacks against enemy Heroes reduce the cooldown of Strafing Run by <c val="#TooltipNumbers"><d ref="-Effect,F18StrafeFireModifyCooldown,Cost[0].CooldownTimeUse" precision="2"/></c> seconds.
+Button/Name/F18FullThrottle=Full Throttle
+Button/SimpleDisplayText/F18FullThrottle=Reduces Afterburner's cooldown
+Button/Tooltip/F18FullThrottle=Reduces the cooldown of Afterburner by <c val="#TooltipNumbers">6</c> seconds.
+Button/Name/F18RamAirIntake=Ram Air Intake
+Button/SimpleDisplayText/F18RamAirIntake=Basic Attacks restore Mana
+Button/Tooltip/F18RamAirIntake=Basic Attacks restore <c val="#TooltipNumbers"><d ref="Effect,F18RamAirRestoreMana,VitalArray[Energy].Change"/></c> Mana.
+Button/Name/F18WarheadUpgrade=Warhead Upgrade
+Button/SimpleDisplayText/F18WarheadUpgrade=Increases Sidewinder's damage
+Button/Tooltip/F18WarheadUpgrade=Sidewinder deals <c val="#TooltipNumbers">60</c> more damage.
+Button/Name/F18AmmoBelt=Extended Ammo Belt
+Button/SimpleDisplayText/F18AmmoBelt=Strafing Run fires an additional burst
+Button/Tooltip/F18AmmoBelt=Strafing Run fires <c val="#TooltipNumbers">1</c> additional burst of cannon fire.
+Button/Name/F18ChaffAndFlares=Chaff and Flares
+Button/SimpleDisplayText/F18ChaffAndFlares=Barrel Roll grants Armor
+Button/Tooltip/F18ChaffAndFlares=Barrel Roll also grants <c val="#TooltipNumbers"><d ref="Behavior,F18ChaffArmor,ArmorModification.AllArmorBonus"/></c> Armor for <c val="#TooltipNumbers"><d ref="Behavior,F18ChaffArmor,Duration"/></c> seconds.
+Button/Name/F18Supercruise=Supercruise
+Button/SimpleDisplayText/F18Supercruise=Afterburner's Movement Speed lasts longer
+Button/Tooltip/F18Supercruise=Afterburner's Movement Speed decays over <c val="#TooltipNumbers">5</c> seconds instead of <c val="#TooltipNumbers">3</c>.
+Button/Name/F18TargetRichEnvironment=Target Rich Environment
+Button/SimpleDisplayText/F18TargetRichEnvironment=Sidewinder hits grant Attack Speed
+Button/Tooltip/F18TargetRichEnvironment=Hitting an enemy with Sidewinder grants <c val="#TooltipNumbers"><d ref="Behavior,F18TargetRichBuff,Modification.AdditiveAttackSpeedFactor*100"/>%</c> Attack Speed for <c val="#TooltipNumbers"><d ref="Behavior,F18TargetRichBuff,Duration"/></c> seconds.
+Button/Name/F18HighGRoll=High-G Roll
+Button/SimpleDisplayText/F18HighGRoll=Reduces Barrel Roll's cooldown
+Button/Tooltip/F18HighGRoll=Reduces the cooldown of Barrel Roll by <c val="#TooltipNumbers">3</c> seconds.
+Button/Name/F18ProximityFuze=Proximity Fuze
+Button/SimpleDisplayText/F18ProximityFuze=Sidewinder damages nearby enemies
+Button/Tooltip/F18ProximityFuze=Sidewinder's explosion also deals <c val="#TooltipNumbers"><d ref="Effect,F18ProximityFuzeDamage,Amount"/></c> damage to other enemies within <c val="#TooltipNumbers"><d ref="Effect,F18ProximityFuzeSearch,AreaArray[0].Radius"/></c> range of the target.
+Button/Name/F18DangerClose=Danger Close
+Button/SimpleDisplayText/F18DangerClose=Increases Strafing Run's Slow
+Button/Tooltip/F18DangerClose=Strafing Run's Slow is increased from <c val="#TooltipNumbers">25%</c> to <c val="#TooltipNumbers">40%</c>.
+Button/Name/F18ExtendedFlares=Extended Flares
+Button/SimpleDisplayText/F18ExtendedFlares=Barrel Roll's Evade lasts longer
+Button/Tooltip/F18ExtendedFlares=Barrel Roll's Evade lasts <c val="#TooltipNumbers">1.5</c> seconds longer.
+Button/Name/F18HotPursuit=Hot Pursuit
+Button/SimpleDisplayText/F18HotPursuit=Afterburner grants Attack Speed
+Button/Tooltip/F18HotPursuit=Afterburner also grants <c val="#TooltipNumbers"><d ref="Behavior,F18HotPursuitBuff,Modification.AdditiveAttackSpeedFactor*100"/>%</c> Attack Speed for <c val="#TooltipNumbers"><d ref="Behavior,F18HotPursuitBuff,Duration"/></c> seconds.
+Button/Name/F18GunRun=Gun Run
+Button/SimpleDisplayText/F18GunRun=Increases Strafing Run's damage
+Button/Tooltip/F18GunRun=Each burst of Strafing Run deals <c val="#TooltipNumbers">25</c> more damage.
+Button/Name/F18AirSuperiority=Air Superiority
+Button/SimpleDisplayText/F18AirSuperiority=Increases Basic Attack range
+Button/Tooltip/F18AirSuperiority=Increases Basic Attack range by <c val="#TooltipNumbers">1</c>.
+Button/Name/F18ArmoredCockpitTalent=Armored Cockpit
+Button/SimpleDisplayText/F18ArmoredCockpitTalent=Gain Armor
+Button/Tooltip/F18ArmoredCockpitTalent=F18 permanently gains <c val="#TooltipNumbers"><d ref="Behavior,F18ArmoredCockpit,ArmorModification.AllArmorBonus"/></c> Armor.
+Button/Name/F18RollingThunder=Rolling Thunder
+Button/SimpleDisplayText/F18RollingThunder=Reduces Carpet Bombing's cooldown
+Button/Tooltip/F18RollingThunder=Reduces the cooldown of Carpet Bombing by <c val="#TooltipNumbers">30</c> seconds.
+Button/Name/F18MachBreaker=Mach Breaker
+Button/SimpleDisplayText/F18MachBreaker=Sonic Boom Stuns longer and recharges faster
+Button/Tooltip/F18MachBreaker=Sonic Boom's Stun lasts <c val="#TooltipNumbers">0.5</c> seconds longer and its cooldown is reduced by <c val="#TooltipNumbers">15</c> seconds.
+Button/Name/F18DangerZone=Danger Zone
+Button/SimpleDisplayText/F18DangerZone=Increases Basic Attack damage
+Button/Tooltip/F18DangerZone=Basic Attacks deal <c val="#TooltipNumbers">35</c> more damage.
+Button/Name/F18HornetSwarm=Hornet Swarm
+Button/SimpleDisplayText/F18HornetSwarm=Sidewinder recharges faster and costs less Mana
+Button/Tooltip/F18HornetSwarm=Reduces Sidewinder's cooldown by <c val="#TooltipNumbers">2</c> seconds and its Mana cost by <c val="#TooltipNumbers">15</c>.
+Behavior/Name/F18AfterburnerSpeed=Afterburner
+Behavior/Tooltip/F18AfterburnerSpeed=Increased Movement Speed.
+Behavior/Name/F18HotPursuitBuff=Hot Pursuit
+Behavior/Tooltip/F18HotPursuitBuff=Increased Attack Speed.
+Behavior/Name/F18TargetRichBuff=Target Rich Environment
+Behavior/Tooltip/F18TargetRichBuff=Increased Attack Speed.
+Behavior/Name/F18BarrelRollEvade=Barrel Roll
+Behavior/Tooltip/F18BarrelRollEvade=Evading Basic Attacks.
+Behavior/Name/F18ChaffArmor=Chaff and Flares
+Behavior/Tooltip/F18ChaffArmor=Increased Armor.
+Behavior/Name/F18ArmoredCockpit=Armored Cockpit
+Behavior/Tooltip/F18ArmoredCockpit=Increased Armor.
+Behavior/Name/F18StrafingRunSlow=Strafing Run
+Behavior/Tooltip/F18StrafingRunSlow=Slowed.
+Behavior/Name/F18SonicBoomStun=Sonic Boom
+Behavior/Tooltip/F18SonicBoomStun=Stunned.
