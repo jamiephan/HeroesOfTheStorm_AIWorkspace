@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<Catalog>
+    <CSound id="LadyofThorns_HeroSlain">
+        <AssetArray index="2" TemplateParam="LadyofThorns_HeroSlain03"/>
+        <AssetArray index="3" removed="1"/>
+    </CSound>
+    <!-- RhyAlMod BEGIN (heroinstall.py) -->
+    <!-- RhyAl BEGIN (CSounds for Mods/GameData/RhyAlMod: Try Mode registers CSounds only from the map's GameData/SoundData.xml; files in base.stormassets/Assets/Sounds/Heroes/RhyAl_Base) -->
+    <CSound id="RhyAlAttackLaunchSound" parent="_FX_Hero_Attack_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Attack_Launch01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Attack_Launch02.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Attack_Launch03.wav" FacialGroup="" />
+        <Select value="Random" />
+        <Volume value="-4.000000,-4.000000" />
+        <Pitch value="-1.000000,1.000000" />
+    </CSound>
+    <CSound id="RhyAlAttackImpactSound" parent="_FX_Hero_Attack_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Attack_Impact01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Attack_Impact02.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Attack_Impact03.wav" FacialGroup="" />
+        <Select value="Random" />
+        <Volume value="-3.000000,-3.000000" />
+        <Pitch value="-1.000000,1.000000" />
+    </CSound>
+    <CSound id="RhyAlSlashStrikeCastSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_SlashStrike_Cast01.wav" FacialGroup="" />
+        <Volume value="-2.000000,-2.000000" />
+    </CSound>
+    <CSound id="RhyAlSlashStrikeDashSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_SlashStrike_Dash01.wav" FacialGroup="" />
+        <Volume value="-2.000000,-2.000000" />
+    </CSound>
+    <CSound id="RhyAlSlashStrikeImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_SlashStrike_Impact01.wav" FacialGroup="" />
+        <Volume value="-1.000000,-1.000000" />
+    </CSound>
+    <CSound id="RhyAlKunaisStormStackSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_KunaisStorm_Stack01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_KunaisStorm_Stack02.wav" FacialGroup="" />
+        <Select value="Random" />
+        <Volume value="-12.000000,-12.000000" />
+        <Pitch value="-1.000000,1.000000" />
+    </CSound>
+    <CSound id="RhyAlKunaisStormReadySound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_KunaisStorm_Ready01.wav" FacialGroup="" />
+        <Volume value="-4.000000,-4.000000" />
+    </CSound>
+    <CSound id="RhyAlKunaisStormCastSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_KunaisStorm_Cast01.wav" FacialGroup="" />
+        <Volume value="-1.000000,-1.000000" />
+    </CSound>
+    <CSound id="RhyAlKunaisStormImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_KunaisStorm_Impact01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_KunaisStorm_Impact02.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_KunaisStorm_Impact03.wav" FacialGroup="" />
+        <Select value="Random" />
+        <Volume value="-4.000000,-4.000000" />
+        <Pitch value="-1.000000,1.000000" />
+    </CSound>
+    <CSound id="RhyAlRapidAssaultTeleportSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_RapidAssault_Teleport01.wav" FacialGroup="" />
+        <Volume value="-2.000000,-2.000000" />
+    </CSound>
+    <CSound id="RhyAlRapidAssaultImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_RapidAssault_Impact01.wav" FacialGroup="" />
+        <Volume value="-2.000000,-2.000000" />
+    </CSound>
+    <CSound id="RhyAlRapidAssaultSwingSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_RapidAssault_Swing01.wav" FacialGroup="" />
+        <Volume value="-1.000000,-1.000000" />
+    </CSound>
+    <CSound id="RhyAlCounterattackChannelSound" parent="_FX_Hero_Spell_Loop">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Counterattack_Channel01.wav" FacialGroup="" />
+        <Volume value="-6.000000,-6.000000" />
+        <SustainFade index="1" Time="250" />
+    </CSound>
+    <CSound id="RhyAlCounterattackAbsorbSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Counterattack_Absorb01.wav" FacialGroup="" />
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Counterattack_Absorb02.wav" FacialGroup="" />
+        <Select value="Random" />
+        <Volume value="-6.000000,-6.000000" />
+        <Pitch value="-1.000000,1.000000" />
+    </CSound>
+    <CSound id="RhyAlCounterattackShockwaveSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Counterattack_Shockwave01.wav" FacialGroup="" />
+        <Volume value="0.000000,0.000000" />
+    </CSound>
+    <CSound id="RhyAlCounterattackImpactSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Counterattack_Impact01.wav" FacialGroup="" />
+        <Volume value="-3.000000,-3.000000" />
+    </CSound>
+    <CSound id="RhyAlReleaseThePowerChannelSound" parent="_FX_Hero_Spell_Loop">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_ReleaseThePower_Channel01.wav" FacialGroup="" />
+        <Volume value="-5.000000,-5.000000" />
+        <SustainFade index="1" Time="250" />
+    </CSound>
+    <CSound id="RhyAlReleaseThePowerSlashSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_ReleaseThePower_Slash01.wav" FacialGroup="" />
+        <Volume value="0.000000,0.000000" />
+    </CSound>
+    <CSound id="RhyAlTrialSwitchSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_Trial_Switch01.wav" FacialGroup="" />
+        <Volume value="-4.000000,-4.000000" />
+    </CSound>
+    <CSound id="RhyAlEyesBoltSound" parent="_FX_Hero_Spell_Launch">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_EyesBolt_Launch01.wav" FacialGroup="" />
+        <Volume value="-3.000000,-3.000000" />
+    </CSound>
+    <CSound id="RhyAlShadowShapeSlashSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_ShadowShape_Slash01.wav" FacialGroup="" />
+        <Volume value="-6.000000,-6.000000" />
+    </CSound>
+    <CSound id="RhyAlFinalStrikeSound" parent="_FX_Hero_Spell_Impact">
+        <AssetArray File="Assets\Sounds\Heroes\RhyAl_Base\RhyAl_FinalStrike_Impact01.wav" FacialGroup="" />
+        <Volume value="-3.000000,-3.000000" />
+    </CSound>
+    <!-- RhyAl END -->
+    <!-- RhyAlMod END -->
+</Catalog>

@@ -119,6 +119,7 @@ class Hero:
         os.makedirs(guard(bsd + '/GameData')); os.makedirs(mod + '/enus.stormdata/LocalizedData')
         xmls = list(self.xmls) + ([os.path.basename(self.map_sounds)] if self.map_sounds else [])
         for x in xmls:
+            os.makedirs(os.path.dirname(bsd + '/GameData/' + x), exist_ok=True)
             shutil.copy2(os.path.join(self.data, x), bsd + '/GameData/' + x)
         with open(bsd + '/GameData.xml', 'w', encoding='utf-8') as f:
             f.write('<?xml version="1.0" encoding="us-ascii"?>\n<Includes>\n' + ''.join('    <Catalog path="GameData/%s" />\n' % x for x in xmls) + '</Includes>\n')
@@ -135,6 +136,7 @@ class Hero:
         dst = bsd + '/Mods/GameData/' + self.id
         os.makedirs(guard(dst), exist_ok=True)
         for x in self.xmls:
+            os.makedirs(guard(os.path.dirname(dst + '/' + x)), exist_ok=True)
             shutil.copy2(os.path.join(self.data, x), guard(dst + '/' + x))
         self.edit_gamedata(bsd + '/GameData.xml')
         self.merge_map_sounds(bsd + '/GameData/SoundData.xml')

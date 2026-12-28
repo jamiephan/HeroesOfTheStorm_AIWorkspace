@@ -37,6 +37,7 @@ Each `HeroesOfTheStorm_TryMode2.0` folder holds only that mod's files. All of th
 |---|---|
 | [`twilight/`](twilight/README.md) | Twilight, the Duskblade: a custom Melee Assassin hero with her own model, VFX, sounds, icons and talents |
 | [`f18/`](f18/README.md) | F18, Hornet of the Nexus: a custom Ranged Assassin fighter jet with its own model, VFX, sounds, icons and talents |
+| [`rhyal/`](rhyal/README.md) | Rhy-al, Revenger of the Nexus: a Melee Assassin from a HeroesFire concept, a Valeera re-skin with her own VFX, sounds, icons, talents and a Galaxy module |
 
 ## Compressing a showcase video
 

@@ -1,0 +1,262 @@
+﻿DocInfo/Author=Blizzard Entertainment
+DocInfo/DescLong=A wide array of Blizzard Heroes meet and do battle in an epic, galactic arena!
+DocInfo/DescShort=5v5
+DocInfo/HowToPlaySummary00=1-Lane Map
+DocInfo/HowToPlaySummaryHeaderTitle=Try Me Mode
+DocInfo/Name=Try Me Mode
+LoadingScreen/Tip=<sp/>
+MapInfo/Player00/Name=Neutral
+MapInfo/Player01/Name=Player 1
+MapInfo/Player02/Name=Player 2
+MapInfo/Player03/Name=Player 3
+MapInfo/Player04/Name=Player 6
+MapInfo/Player05/Name=Order
+MapInfo/Player06/Name=Chaos
+MapInfo/Player07/Name=Hostile
+MapInfo/Player08/Name=Player 8
+MapInfo/Player09/Name=Player 9
+MapInfo/Player10/Name=Player 10
+MapInfo/Player11/Name=Order
+MapInfo/Player12/Name=Chaos
+MapInfo/Player13/Name=Hostile
+Param/Expression/06B55100=Level ~A~
+Param/Expression/D5756675=Level ~A~
+Param/Value/0159F0CD=Cooldown Remaining:<n/>
+Param/Value/0DFC5BFE=Enemy Hero disabled.
+Param/Value/11FCABBC=Complete Quests
+Param/Value/13638A0B=Enemy Hero changed.
+Param/Value/14D6D78C=Set Level
+Param/Value/1B772179=Total Healing:
+Param/Value/1B9EC8F5=Ally Hero changed.
+Param/Value/1DD1DAE2=Set Game Speed
+Param/Value/2531993C=Minions On
+Param/Value/2A10360B=Calculating...
+Param/Value/3351994B=Slow
+Param/Value/40BAD03B=None
+Param/Value/4717C522=Short cooldowns mode disabled.
+Param/Value/50AC6CC0=<s val="Storm_Damage_Kicker_2"><c val="FFFF00">Life Reset</c></s>
+Param/Value/53F8538D=Ally Hero disabled.
+Param/Value/55B57A74=Top
+Param/Value/586F27A5=<s val="Storm_Damage_Kicker_2"><c val="FFFF00">Life Reset</c></s>
+Param/Value/58880942=Forts are refreshed.
+Param/Value/6910918C=Switch to "Gall"
+Param/Value/70F48DBF=Select Ally Hero
+Param/Value/73D125C6=Fast
+Param/Value/8050D234=Cooldown Remaining:<n/>
+Param/Value/8053B137=Damage Per Second:
+Param/Value/80D135EB=Forts Reset
+Param/Value/8366907A=Normal
+Param/Value/89D34F70=Switch to "Cho"
+Param/Value/8C8838EB=None
+Param/Value/8EE3BB5D=Total Damage:
+Param/Value/90EBF72A=Target Dummy
+Param/Value/9A23A514=Toggle Minions
+Param/Value/9BCD7817=Select Enemy Hero
+Param/Value/A2085E1B=Game speed changed.
+Param/Value/A547A261=Damage Last Second:
+Param/Value/B167ACDF=Healing Dummy
+Param/Value/B40E70D4=Talents are reset
+Param/Value/C711B585=Normal
+Param/Value/CE2070C5=Minions Off
+Param/Value/D23DD11C=Reset Talents
+Param/Value/D76885E8=Faster
+Param/Value/D9424D70=Slower
+Param/Value/DF5AE202=Completing all Quests.  Adding 5 stacks to unlimited Quests.
+Param/Value/E00DC301=Short cooldowns mode enabled.
+Param/Value/E43AD353=Refresh Forts
+Param/Value/E6197E2C=<n/><n/><s val="Storm_Damage_Kicker_2"><c val="FFFF00">Life Restored</c></s>
+Param/Value/EA8300F6=Healing Per Second:
+Param/Value/F83A9144=<s val="Storm_Damage_Kicker_2"><c val="FFFF00">Leashed</c></s>
+Param/Value/FBA73385=Healing Last Second:
+Param/Value/FC829803=Toggle Cooldowns
+UI/ResourceToolTip0=Gold is used to buy items for your Hero.
+Variant001/Desc=The Blue Team versus the Orange Team.
+Variant001/ModeDesc=Players can choose their Heroes.
+Variant001/ModeName=Standard
+Variant001/Name=5v5
+Variant002/ModeDesc=All settings may be customized.
+Variant002/ModeName=Custom
+Hero/Name/RhyAl=Rhy-al
+Hero/SortName/RhyAl=Rhyal
+Hero/Title/RhyAl=Revenger of the Nexus
+Hero/Description/RhyAl=The world of Nexus is a vast universe and accordingly led to the development of many empires born to conquer. Represented among them is a notorious assassin: Rhy-al, the best assassin from Nexus.
+Hero/Info/RhyAl=Melee Assassin. Pick a Trial, dash in with Slash Strike, build Kunai stacks with Basic Attacks and finish fleeing enemies with Rapid Assault. Strong mobility, takedowns and damage; weak initiation, crowd control and support.
+Hero/AlternateNameSearchText/RhyAl=Rhy-al Rhyal Revenger Assassin
+Unit/Name/HeroRhyAl=Rhy-al
+Abil/Name/RhyAlSlashStrike=Slash Strike
+Abil/Name/RhyAlKunaisStorm=Kunais Storm
+Abil/Name/RhyAlRapidAssault=Rapid Assault
+Abil/Name/RhyAlRapidAssaultLong=Rapid Assault
+Abil/Name/RhyAlRapidAssaultSwing=Swing
+Abil/Name/RhyAlCounterattack=Counterattack
+Abil/Name/RhyAlCounterattackCancel=End Counterattack
+Abil/Name/RhyAlCounterattackShockwave=Shockwave
+Abil/Name/RhyAlReleaseThePower=Release the Power
+Abil/Name/RhyAlHuntressStrike=Huntress
+Abil/Name/RhyAlTrial=Trials
+Abil/Name/RhyAlEyesBolt=Eyes Bolt
+Button/Name/RhyAlTrial=Trials
+Button/SimpleDisplayText/RhyAlTrial=Choose a Trial: Wind, Decline or Stone
+Button/Tooltip/RhyAlTrial=Rhy-al follows one of three Trials.<n/><n/><c val="#AbilityPassive">Wind:</c> +20% Basic Attack damage. Damaging enemy Heroes grants 4% Attack Speed for 3 seconds, stacking to 20%.<n/><c val="#AbilityPassive">Decline:</c> Basic Attacks reduce the target's Attack Speed by 20% for 1 second. Damaging enemy Heroes reduces their damage by 4% for 3 seconds, stacking to 20%.<n/><c val="#AbilityPassive">Stone:</c> +20% healing received. Each enemy Hero Takedown permanently grants 4% maximum Health, up to 20%.<n/><n/>Press to cycle Wind, Decline and Stone. The Trial locks the first time Rhy-al damages an enemy Hero (training dummies don't count). Choosing a Heroic Ability at level 10 allows one more change.
+Button/Name/RhyAlTrialWind=Trial of Wind
+Button/SimpleDisplayText/RhyAlTrialWind=Current Trial: Wind. Attack damage and stacking Attack Speed
+Button/Tooltip/RhyAlTrialWind=<c val="#AbilityPassive">Passive:</c> Basic Attacks deal <c val="#TooltipNumbers"><d ref="Behavior,RhyAlTrialWind,Modification.DamageDealtFraction[Basic]*100"/>%</c> more damage.<n/><n/>Damaging an enemy Hero grants <c val="#TooltipNumbers"><d ref="Behavior,RhyAlTrialWindHaste,Modification.AdditiveAttackSpeedFactor*100"/>%</c> Attack Speed for <c val="#TooltipNumbers"><d ref="Behavior,RhyAlTrialWindHaste,Duration"/></c> seconds, stacking up to <c val="#TooltipNumbers">5</c> times.<n/><n/>Press to change to the Trial of Decline.<n/><n/>Press to cycle Wind, Decline and Stone. The Trial locks the first time Rhy-al damages an enemy Hero (training dummies don't count). Choosing a Heroic Ability at level 10 allows one more change.
+Button/Name/RhyAlTrialDecline=Trial of Decline
+Button/SimpleDisplayText/RhyAlTrialDecline=Current Trial: Decline. Weaken enemy Heroes you damage
+Button/Tooltip/RhyAlTrialDecline=<c val="#AbilityPassive">Passive:</c> Basic Attacks reduce the target's Attack Speed by <c val="#TooltipNumbers">20%</c> for <c val="#TooltipNumbers"><d ref="Behavior,RhyAlTrialDeclineAttackSlow,Duration"/></c> second.<n/><n/>Damaging an enemy Hero reduces the damage it deals by <c val="#TooltipNumbers">4%</c> for <c val="#TooltipNumbers"><d ref="Behavior,RhyAlTrialDeclineWeaken,Duration"/></c> seconds, stacking up to <c val="#TooltipNumbers">20%</c>.<n/><n/>Press to change to the Trial of Stone.<n/><n/>Press to cycle Wind, Decline and Stone. The Trial locks the first time Rhy-al damages an enemy Hero (training dummies don't count). Choosing a Heroic Ability at level 10 allows one more change.
+Button/Name/RhyAlTrialStone=Trial of Stone
+Button/SimpleDisplayText/RhyAlTrialStone=Current Trial: Stone. Healing received and Health from Takedowns
+Button/Tooltip/RhyAlTrialStone=<c val="#AbilityPassive">Passive:</c> Rhy-al receives <c val="#TooltipNumbers"><d ref="Behavior,RhyAlTrialStone,Modification.HealTakenAdditiveMultiplier*100"/>%</c> more healing.<n/><n/>Each enemy Hero Takedown permanently increases her maximum Health by <c val="#TooltipNumbers">4%</c>, up to <c val="#TooltipNumbers">5</c> times.<n/><n/>Press to change to the Trial of Wind.<n/><n/>Press to cycle Wind, Decline and Stone. The Trial locks the first time Rhy-al damages an enemy Hero (training dummies don't count). Choosing a Heroic Ability at level 10 allows one more change.
+Button/Name/RhyAlSlashStrike=Slash Strike
+Button/SimpleDisplayText/RhyAlSlashStrike=Mark an area, then dash there and slash
+Button/Tooltip/RhyAlSlashStrike=Mark the target area. After <c val="#TooltipNumbers">0.5</c> seconds Rhy-al dashes to it and slashes, dealing <c val="#TooltipNumbers"><d ref="Effect,RhyAlSlashStrikeDamage,Amount"/></c> damage to enemies within <c val="#TooltipNumbers">2.5</c> and an additional <c val="#TooltipNumbers"><d ref="Effect,RhyAlSlashStrikeInnerDamage,Amount"/></c> damage to enemies in the center of the area.<n/><n/>The dash cannot cross walls.
+Button/Name/RhyAlKunaisStorm=Kunais Storm
+Button/SimpleDisplayText/RhyAlKunaisStorm=Throw kunais around you. Needs 6 Kunai stacks
+Button/Tooltip/RhyAlKunaisStorm=<c val="#AbilityPassive">Passive:</c> Each Basic Attack grants <c val="#TooltipNumbers">1</c> Kunai stack, or <c val="#TooltipNumbers">2</c> against Heroes, up to <c val="#TooltipNumbers">6</c>.<n/><n/>With <c val="#TooltipNumbers">6</c> stacks, consume them to throw kunais around Rhy-al, dealing <c val="#TooltipNumbers"><d ref="Effect,RhyAlKunaisStormDamage,Amount"/></c> damage to nearby enemies and healing her for <c val="#TooltipNumbers"><d ref="Effect,RhyAlKunaisStormHeal,RechargeVitalRate"/></c> Health per enemy Hero hit.
+Button/Name/RhyAlRapidAssault=Rapid Assault
+Button/SimpleDisplayText/RhyAlRapidAssault=Teleport behind an enemy and strike. Reactivate to Swing
+Button/Tooltip/RhyAlRapidAssault=Teleport behind the target enemy and strike it for <c val="#TooltipNumbers"><d ref="Effect,RhyAlRapidAssaultDamage,Amount"/></c> damage.<n/><n/>For <c val="#TooltipNumbers"><d ref="Behavior,RhyAlRapidAssaultSwingWindow,Duration"/></c> seconds Rapid Assault can be reactivated to Swing, dealing <c val="#TooltipNumbers"><d ref="Effect,RhyAlRapidAssaultSwingDamage,Amount"/></c> damage to enemies in front of her and knocking them back.
+Button/Name/RhyAlRapidAssaultSwing=Swing
+Button/SimpleDisplayText/RhyAlRapidAssaultSwing=Sweep in front of you and knock enemies back
+Button/Tooltip/RhyAlRapidAssaultSwing=Swing in an arc toward the target direction, dealing <c val="#TooltipNumbers"><d ref="Effect,RhyAlRapidAssaultSwingDamage,Amount"/></c> damage to enemies hit and knocking them back.
+Button/Name/RhyAlCounterattack=Counterattack
+Button/SimpleDisplayText/RhyAlCounterattack=Brace and absorb damage, then release it as a Shockwave
+Button/Tooltip/RhyAlCounterattack=Brace for <c val="#TooltipNumbers"><d ref="Behavior,RhyAlCounterattackChannel,Duration"/></c> seconds, unable to move or attack, taking <c val="#TooltipNumbers">60%</c> less damage and storing the damage prevented.<n/><n/>When the stance ends, Counterattack can be reactivated within <c val="#TooltipNumbers"><d ref="Behavior,RhyAlCounterattackShockwaveWindow,Duration"/></c> seconds to release a Shockwave in a line, dealing damage equal to <c val="#TooltipNumbers">100%</c> of the stored damage to all enemies in its path.
+Button/Name/RhyAlCounterattackCancel=End Counterattack
+Button/SimpleDisplayText/RhyAlCounterattackCancel=End the stance early
+Button/Tooltip/RhyAlCounterattackCancel=End Counterattack early. The Shockwave becomes available immediately.
+Button/Name/RhyAlCounterattackShockwave=Shockwave
+Button/SimpleDisplayText/RhyAlCounterattackShockwave=Release the stored damage in a line
+Button/Tooltip/RhyAlCounterattackShockwave=Release a Shockwave toward the target direction that deals damage equal to <c val="#TooltipNumbers">100%</c> of the damage absorbed by Counterattack to all enemies in its path.
+Button/Name/RhyAlReleaseThePower=Release the Power
+Button/SimpleDisplayText/RhyAlReleaseThePower=Store the damage you deal, then unleash a slash
+Button/Tooltip/RhyAlReleaseThePower=For <c val="#TooltipNumbers"><d ref="Behavior,RhyAlReleaseThePowerChannel,Duration"/></c> seconds Rhy-al takes <c val="#TooltipNumbers">50%</c> reduced duration from Stuns, Roots, Silences and Slows and records all damage she deals.<n/><n/>When it ends she slashes around herself, dealing <c val="#TooltipNumbers"><d ref="Effect,RhyAlReleaseThePowerSlashDamage,Amount"/></c> damage plus <c val="#TooltipNumbers">50%</c> of the recorded damage to nearby enemies.
+Button/Name/RhyAlHuntressStrike=Huntress
+Button/SimpleDisplayText/RhyAlHuntressStrike=Teleport and slash again
+Button/Tooltip/RhyAlHuntressStrike=Teleport to the target point and instantly slash again, dealing <c val="#TooltipNumbers"><d ref="Effect,RhyAlReleaseThePowerSlashDamage,Amount"/></c> damage plus <c val="#TooltipNumbers">50%</c> of the damage recorded by Release the Power to nearby enemies.
+Button/Name/RhyAlWildHunt=Wild Hunt
+Button/SimpleDisplayText/RhyAlWildHunt=Abilities used from Stealth or a bush deal double damage
+Button/Tooltip/RhyAlWildHunt=Using an Ability while Stealthed or inside a bush increases Ability damage by <c val="#TooltipNumbers"><d ref="Behavior,RhyAlWildHuntEmpower,Modification.DamageDealtFraction[Ability]*100"/>%</c> for <c val="#TooltipNumbers"><d ref="Behavior,RhyAlWildHuntEmpower,Duration"/></c> seconds.<n/><n/>This effect has a <c val="#TooltipNumbers"><d ref="Behavior,RhyAlWildHuntCooldown,Duration"/></c> second cooldown.
+Button/Name/RhyAlPhasesBlade=Phases Blade
+Button/SimpleDisplayText/RhyAlPhasesBlade=Basic Attacks grant stacking damage. Quest: keep it
+Button/Tooltip/RhyAlPhasesBlade=Each Basic Attack increases Basic Attack damage by <c val="#TooltipNumbers">1%</c> for <c val="#TooltipNumbers"><d ref="Behavior,RhyAlPhasesBladeStack,Duration"/></c> seconds, <c val="#TooltipNumbers">2%</c> against Heroes, stacking up to <c val="#TooltipNumbers">20%</c>.<n/><n/><c val="#TooltipQuest">Quest:</c> When Rhy-al participates in a Hero Takedown, her current number of stacks becomes a permanent bonus if it is higher than the previous one (up to <c val="#TooltipNumbers">20%</c>).<n/><n/><c val="#TooltipQuest">Permanent stacks:</c> <c val="#TooltipNumbers"><d ref="$BehaviorStackCount:RhyAlPhasesBladeQuestToken$"/>/<d ref="Behavior,RhyAlPhasesBladeQuestToken,Max"/></c>
+Button/Name/RhyAlThirstyHunter=Thirsty Hunter
+Button/SimpleDisplayText/RhyAlThirstyHunter=Hero Takedowns grant a bonus based on the victim's role
+Button/Tooltip/RhyAlThirstyHunter=After a Hero Takedown gain a bonus for 15 seconds based on the victim's role:<n/>Tank or Bruiser: <c val="#TooltipNumbers">20</c> Armor.<n/>Assassin: <c val="#TooltipNumbers">20%</c> increased damage.<n/>Healer or Support: a Shield equal to <c val="#TooltipNumbers">20%</c> of her maximum Health.<n/><n/>Only the latest bonus is active.
+Button/Name/RhyAlShadowShape=Shadow Shape
+Button/SimpleDisplayText/RhyAlShadowShape=Quest: hit Heroes with each Ability. Reward: shadow Slash Strikes
+Button/Tooltip/RhyAlShadowShape=<c val="#TooltipQuest">Quest:</c> Hit enemy Heroes <c val="#TooltipNumbers">10</c> times with each of Slash Strike, Kunais Storm and Rapid Assault (<c val="#TooltipNumbers">30</c> total).<n/><n/><c val="#TooltipQuest">Reward:</c> After using a Basic Ability, a shadow releases an untalented Slash Strike in front of Rhy-al after <c val="#TooltipNumbers">1</c> second, dealing <c val="#TooltipNumbers">25%</c> damage.<n/><n/><c val="#TooltipQuest">Hero hits:</c> <c val="#TooltipNumbers"><d ref="$BehaviorStackCount:RhyAlShadowShapeQuestToken$"/>/<d ref="Behavior,RhyAlShadowShapeQuestToken,Max"/></c>
+Button/Name/RhyAlSustain=Sustain
+Button/SimpleDisplayText/RhyAlSustain=Slash Strike and Kunais Storm empower Rapid Assault
+Button/Tooltip/RhyAlSustain=Each use of Slash Strike or Kunais Storm increases the damage of the next Rapid Assault teleport strike by <c val="#TooltipNumbers">50%</c>, stacking up to <c val="#TooltipNumbers">5</c> times. Stacks are consumed when Rapid Assault is used.
+Button/Name/RhyAlRainCross=Rain-cross
+Button/SimpleDisplayText/RhyAlRainCross=Increases Kunais Storm radius. Quest: bonus damage to wounded Heroes
+Button/Tooltip/RhyAlRainCross=Increases the radius of Kunais Storm by <c val="#TooltipNumbers">25%</c>.<n/><n/><c val="#TooltipQuest">Quest:</c> Hit enemy Heroes <c val="#TooltipNumbers">100</c> times with Kunais Storm.<n/><c val="#TooltipQuest">Reward:</c> Kunais Storm deals <c val="#TooltipNumbers">50%</c> more damage to Heroes below <c val="#TooltipNumbers">75%</c> Health.<n/><n/><c val="#TooltipQuest">Hero hits:</c> <c val="#TooltipNumbers"><d ref="$BehaviorStackCount:RhyAlRainCrossQuestToken$"/>/<d ref="Behavior,RhyAlRainCrossQuestToken,Max"/></c>
+Button/Name/RhyAlDeathShot=Death Shot
+Button/SimpleDisplayText/RhyAlDeathShot=Ability damage to Heroes grants Kunai stacks. Kunais Storm costs less
+Button/Tooltip/RhyAlDeathShot=Damaging an enemy Hero with a Basic or Heroic Ability grants <c val="#TooltipNumbers">1</c> Kunai stack.<n/><n/>Reduces the Mana cost of Kunais Storm from <c val="#TooltipNumbers">30</c> to <c val="#TooltipNumbers">20</c>.
+Button/Name/RhyAlExecutioner=Executioner
+Button/SimpleDisplayText/RhyAlExecutioner=After an Ability, the next Basic Attack deals more damage
+Button/Tooltip/RhyAlExecutioner=After using a Basic Ability, Rhy-al's next Basic Attack deals <c val="#TooltipNumbers"><d ref="Behavior,RhyAlExecutionerQ,Modification.DamageDealtFraction[Basic]*100"/>%</c> more damage. If it kills an enemy Hero, the cooldown of that Ability is reset.<n/><n/>The reset has a <c val="#TooltipNumbers"><d ref="Behavior,RhyAlExecutionerCooldown,Duration"/></c> second cooldown.
+Button/Name/RhyAlSwapKnight=Swap Knight
+Button/SimpleDisplayText/RhyAlSwapKnight=Slash Strike and Rapid Assault empower each other
+Button/Tooltip/RhyAlSwapKnight=After Rapid Assault, the next Slash Strike within <c val="#TooltipNumbers">10</c> seconds teleports instantly and ignores walls.<n/><n/>After Slash Strike, the next Rapid Assault within <c val="#TooltipNumbers">10</c> seconds has <c val="#TooltipNumbers">40%</c> more range and Stuns the target for <c val="#TooltipNumbers"><d ref="Behavior,RhyAlSwapKnightStun,Duration"/></c> second.
+Button/Name/RhyAlSlashOfFate=Slash of Fate
+Button/SimpleDisplayText/RhyAlSlashOfFate=Slash Strike heals and hits harder in a larger area
+Button/Tooltip/RhyAlSlashOfFate=Slash Strike heals Rhy-al for <c val="#TooltipNumbers">30%</c> of the damage dealt to enemy Heroes in the center of the area. Its radius is increased by <c val="#TooltipNumbers">20%</c> and the center bonus damage is increased by <c val="#TooltipNumbers">100%</c>.
+Button/Name/RhyAlDrainHit=Drain Hit
+Button/SimpleDisplayText/RhyAlDrainHit=Heroes hit by Kunais Storm empower its next healing
+Button/Tooltip/RhyAlDrainHit=Each enemy Hero hit by Kunais Storm increases the healing of the next Kunais Storm by <c val="#TooltipNumbers">25%</c>, up to <c val="#TooltipNumbers">100%</c>.
+Button/Name/RhyAlMendingStrikes=Mending Strikes
+Button/SimpleDisplayText/RhyAlMendingStrikes=Basic Attacks deal bonus damage and heal based on max Health
+Button/Tooltip/RhyAlMendingStrikes=Basic Attacks deal bonus damage equal to <c val="#TooltipNumbers">1.5%</c> of Rhy-al's maximum Health and heal her for the same amount. Doubled against Heroes.
+Button/Name/RhyAlFlowOfDeath=Flow of Death
+Button/SimpleDisplayText/RhyAlFlowOfDeath=Slash Strike cooldown reduced per Hero hit, costs less Mana
+Button/Tooltip/RhyAlFlowOfDeath=Each enemy Hero hit by Slash Strike reduces its cooldown by <c val="#TooltipNumbers">2</c> seconds.<n/><n/>Reduces the Mana cost of Slash Strike from <c val="#TooltipNumbers">60</c> to <c val="#TooltipNumbers">30</c>.
+Button/Name/RhyAlAlphaKill=Alpha Kill
+Button/SimpleDisplayText/RhyAlAlphaKill=Rapid Assault kills refund it and grant Spell Power
+Button/Tooltip/RhyAlAlphaKill=If Rapid Assault kills an enemy Hero, its cooldown and Mana cost are refunded and Rhy-al gains <c val="#TooltipNumbers"><d ref="Behavior,RhyAlAlphaKillSpellPower,Modification.DamageDealtFraction[Ability]*100"/>%</c> Spell Power for <c val="#TooltipNumbers"><d ref="Behavior,RhyAlAlphaKillSpellPower,Duration"/></c> seconds, stacking up to <c val="#TooltipNumbers">3</c> times.
+Button/Name/RhyAlEyesBolt=Eyes Bolt
+Button/SimpleDisplayText/RhyAlEyesBolt=Activate to teleport and gain Stealth
+Button/Tooltip/RhyAlEyesBolt=Activate to teleport to the target point up to <c val="#TooltipNumbers"><d ref="Abil,RhyAlEyesBolt,Range"/></c> range away and gain Stealth for <c val="#TooltipNumbers"><d ref="Behavior,RhyAlEyesBoltCloak,Duration"/></c> seconds.<n/><n/>Cooldown: <c val="#TooltipNumbers"><d ref="Abil,RhyAlEyesBolt,Cost[0].Cooldown.TimeUse"/></c> seconds.
+Button/Name/RhyAlAdvanceCounterattack=Advance Counterattack
+Button/SimpleDisplayText/RhyAlAdvanceCounterattack=Each absorbed hit lowers the cooldown and empowers Shockwave
+Button/Tooltip/RhyAlAdvanceCounterattack=Each time Counterattack absorbs damage, its cooldown is reduced by <c val="#TooltipNumbers">1</c> second and the Shockwave deals <c val="#TooltipNumbers">1%</c> more damage.
+Button/Name/RhyAlHuntress=Huntress
+Button/SimpleDisplayText/RhyAlHuntress=Release the Power hits lower its cooldown. Reactivate to slash again
+Button/Tooltip/RhyAlHuntress=Each enemy hit by the Release the Power slash, and each damage instance it records, reduces its cooldown by <c val="#TooltipNumbers">1</c> second.<n/><n/>After the slash, Release the Power can be reactivated within <c val="#TooltipNumbers"><d ref="Behavior,RhyAlHuntressWindow,Duration"/></c> seconds to teleport to a point up to <c val="#TooltipNumbers"><d ref="Abil,RhyAlHuntressStrike,Range"/></c> range away and slash again.
+Button/Name/RhyAlFinalStrike=Final Strike
+Button/SimpleDisplayText/RhyAlFinalStrike=Every third Basic Attack deals bonus area damage that ignores Armor
+Button/Tooltip/RhyAlFinalStrike=Every third Basic Attack within <c val="#TooltipNumbers"><d ref="Behavior,RhyAlFinalStrikeCounter,Duration"/></c> seconds deals <c val="#TooltipNumbers"><d ref="Effect,RhyAlFinalStrikeDamage,Amount"/></c> bonus damage to enemies around Rhy-al. This damage ignores Armor and Shields.
+Button/Name/RhyAlSlaughter=Slaughter
+Button/SimpleDisplayText/RhyAlSlaughter=Thirsty Hunter grants all of its bonuses
+Button/Tooltip/RhyAlSlaughter=Hero Takedowns grant all of Thirsty Hunter's bonuses at once: Armor, increased damage and a Shield. Works even if Thirsty Hunter was not chosen.
+Behavior/Name/RhyAlKunaiStacks=Kunai
+Behavior/Tooltip/RhyAlKunaiStacks=Kunais Storm is ready at 6 stacks.
+Behavior/Name/RhyAlTrialWindHaste=Trial of Wind
+Behavior/Tooltip/RhyAlTrialWindHaste=Increased Attack Speed.
+Behavior/Name/RhyAlTrialDeclineWeaken=Trial of Decline
+Behavior/Tooltip/RhyAlTrialDeclineWeaken=Dealing less damage.
+Behavior/Name/RhyAlTrialDeclineAttackSlow=Trial of Decline
+Behavior/Tooltip/RhyAlTrialDeclineAttackSlow=Attack Speed reduced.
+Behavior/Name/RhyAlTrialStoneHealth=Trial of Stone
+Behavior/Tooltip/RhyAlTrialStoneHealth=Increased maximum Health.
+Behavior/Name/RhyAlRapidAssaultSwingWindow=Swing
+Behavior/Tooltip/RhyAlRapidAssaultSwingWindow=Rapid Assault can be reactivated to Swing.
+Behavior/Name/RhyAlCounterattackChannel=Counterattack
+Behavior/Tooltip/RhyAlCounterattackChannel=Taking 60% less damage and storing it.
+Behavior/Name/RhyAlCounterattackShockwaveWindow=Shockwave
+Behavior/Tooltip/RhyAlCounterattackShockwaveWindow=Counterattack can be reactivated to release a Shockwave.
+Behavior/Name/RhyAlReleaseThePowerChannel=Release the Power
+Behavior/Tooltip/RhyAlReleaseThePowerChannel=Recording damage dealt.
+Behavior/Name/RhyAlHuntressWindow=Huntress
+Behavior/Tooltip/RhyAlHuntressWindow=Release the Power can be reactivated to teleport and slash again.
+Behavior/Name/RhyAlEyesBoltCloak=Eyes Bolt
+Behavior/Tooltip/RhyAlEyesBoltCloak=Stealthed.
+Behavior/Name/RhyAlWildHuntEmpower=Wild Hunt
+Behavior/Tooltip/RhyAlWildHuntEmpower=Ability damage increased.
+Behavior/Name/RhyAlWildHuntCooldown=Wild Hunt
+Behavior/Tooltip/RhyAlWildHuntCooldown=Wild Hunt is on cooldown.
+Behavior/Name/RhyAlExecutionerQ=Executioner
+Behavior/Tooltip/RhyAlExecutionerQ=The next Basic Attack deals more damage.
+Behavior/Name/RhyAlExecutionerW=Executioner
+Behavior/Tooltip/RhyAlExecutionerW=The next Basic Attack deals more damage.
+Behavior/Name/RhyAlExecutionerE=Executioner
+Behavior/Tooltip/RhyAlExecutionerE=The next Basic Attack deals more damage.
+Behavior/Name/RhyAlSustainToken=Sustain
+Behavior/Tooltip/RhyAlSustainToken=The next Rapid Assault deals more damage.
+Behavior/Name/RhyAlSwapKnightQ=Swap Knight
+Behavior/Tooltip/RhyAlSwapKnightQ=The next Slash Strike teleports instantly.
+Behavior/Name/RhyAlSwapKnightE=Swap Knight
+Behavior/Tooltip/RhyAlSwapKnightE=The next Rapid Assault has more range and Stuns.
+Behavior/Name/RhyAlSwapKnightStun=Swap Knight
+Behavior/Tooltip/RhyAlSwapKnightStun=Stunned.
+Behavior/Name/RhyAlAlphaKillSpellPower=Alpha Kill
+Behavior/Tooltip/RhyAlAlphaKillSpellPower=Increased Spell Power.
+Behavior/Name/RhyAlPhasesBladeStack=Phases Blade
+Behavior/Tooltip/RhyAlPhasesBladeStack=Increased Basic Attack damage.
+Behavior/Name/RhyAlFinalStrikeCounter=Final Strike
+Behavior/Tooltip/RhyAlFinalStrikeCounter=Every third Basic Attack deals bonus damage.
+Behavior/Name/RhyAlThirstyHunterArmor=Thirsty Hunter
+Behavior/Tooltip/RhyAlThirstyHunterArmor=Increased Armor.
+Behavior/Name/RhyAlThirstyHunterDamage=Thirsty Hunter
+Behavior/Tooltip/RhyAlThirstyHunterDamage=Increased damage.
+Behavior/Name/RhyAlThirstyHunterShield=Thirsty Hunter
+Behavior/Tooltip/RhyAlThirstyHunterShield=Shielded.
+Behavior/Name/RhyAlPhasesBladeQuestToken=Phases Blade
+Behavior/Tooltip/RhyAlPhasesBladeQuestToken=Permanent Basic Attack damage bonus.
+Behavior/Name/RhyAlShadowShapeQuestToken=Shadow Shape
+Behavior/Tooltip/RhyAlShadowShapeQuestToken=Hits on enemy Heroes.
+Behavior/Name/RhyAlRainCrossQuestToken=Rain-cross
+Behavior/Tooltip/RhyAlRainCrossQuestToken=Kunais Storm hits on enemy Heroes.
+Behavior/Name/RhyAlTrialLocked=Trial Locked
+Behavior/Tooltip/RhyAlTrialLocked=Rhy-al has damaged an enemy Hero, so her Trial can no longer be changed. Choosing a Heroic Ability at level 10 allows one more change.
+Abil/Name/RhyAlTrialFromWind=Trial of Wind
+Abil/Name/RhyAlTrialFromDecline=Trial of Decline
+Abil/Name/RhyAlTrialFromStone=Trial of Stone
+Behavior/Name/RhyAlTrialWind=Trial of Wind
+Behavior/Tooltip/RhyAlTrialWind=Active Trial. +20% Basic Attack damage; damaging enemy Heroes grants Attack Speed. Press D to change.
+Behavior/Name/RhyAlTrialDecline=Trial of Decline
+Behavior/Tooltip/RhyAlTrialDecline=Active Trial. Basic Attacks slow Attack Speed; damaging enemy Heroes lowers their damage. Press D to change.
+Behavior/Name/RhyAlTrialStone=Trial of Stone
+Behavior/Tooltip/RhyAlTrialStone=Active Trial. +20% healing received; Hero takedowns grant maximum Health. Press D to change.

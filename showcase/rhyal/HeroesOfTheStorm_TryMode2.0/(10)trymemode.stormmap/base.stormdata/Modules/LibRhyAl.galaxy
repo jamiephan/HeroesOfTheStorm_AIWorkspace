@@ -1,0 +1,170 @@
+include "TriggerLibs/NativeLib"
+
+//--------------------------------------------------------------------------------------------------
+// Library: Rhy-al (HRHY)
+//--------------------------------------------------------------------------------------------------
+// Trigger glue for the parts of Rhy-al that catalog data cannot express:
+//  - Counterattack (R1): records the damage the stance prevented into RhyAlCounterattackAbsorbedToken
+//    (the Shockwave reads it through RhyAlCounterattackAbsorbedAccumulator).
+//  - Release the Power (R2): records damage Rhy-al deals during the 3 s window into
+//    RhyAlReleaseThePowerRecordedToken (slash reads 50% of it); Huntress: -1 s cooldown per recorded instance.
+//  - Hero takedowns: Trial of Stone health stacks (RhyAlTakedownSet), Thirsty Hunter / Slaughter role
+//    bonus, Phases Blade quest (keep the highest stack count reached).
+// libGame_ / libCore_ come from the map script's own includes (as LibPlayers.galaxy relies on).
+
+// Variable Declarations
+
+// Trigger Declarations
+trigger libHRHY_gt_RhyAlDamageRecorder;
+trigger libHRHY_gt_RhyAlTakedown;
+
+// Library Initialization
+void libHRHY_InitVariables ();
+
+// External Library Initialization
+void libHRHY_InitLibraries () {
+    libNtve_InitVariables();
+}
+
+// Variable Initialization
+bool libHRHY_InitVariables_completed = false;
+
+void libHRHY_InitVariables () {
+    if (libHRHY_InitVariables_completed) {
+        return;
+    }
+
+    libHRHY_InitVariables_completed = true;
+}
+
+// Triggers
+//--------------------------------------------------------------------------------------------------
+// Trigger: RhyAlDamageRecorder
+//--------------------------------------------------------------------------------------------------
+bool libHRHY_gt_RhyAlDamageRecorder_Func (bool testConds, bool runActions) {
+    // Variable Declarations
+    unit lv_target;
+    unit lv_source;
+    fixed lv_amount;
+
+    // Variable Initialization
+    lv_target = EventUnit();
+    lv_source = EventUnitDamageSourceUnit();
+    lv_amount = (EventUnitDamageAmount() + EventUnitDamageBehaviorShield());
+
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    if ((lv_amount <= 0.0)) {
+        return true;
+    }
+
+    // R1: the stance takes 40% of the damage (ModifyFraction 0.4), so the prevented part is 1.5x what landed
+    if ((lv_target != null) && (UnitGetType(lv_target) == "HeroRhyAl") && (UnitHasBehavior2(lv_target, "RhyAlCounterattackChannel") == true)) {
+        libGame_gf_ModifyTokenCount(FixedToInt(((lv_amount * 1.5) + 0.5)), "RhyAlCounterattackAbsorbedToken", lv_target);
+    }
+
+    // R2: damage dealt to enemies while Release the Power is active (the closing slash itself is not recorded)
+    if ((lv_source != null) && (lv_target != null) && (UnitGetType(lv_source) == "HeroRhyAl") && (UnitHasBehavior2(lv_source, "RhyAlReleaseThePowerChannel") == true) && (EventUnitDamageEffect() != "RhyAlReleaseThePowerSlashDamage") && (libNtve_gf_PlayerIsEnemy(UnitGetOwner(lv_source), UnitGetOwner(lv_target), libNtve_ge_PlayerRelation_Enemy) == true)) {
+        libGame_gf_ModifyTokenCount(FixedToInt((lv_amount + 0.5)), "RhyAlReleaseThePowerRecordedToken", lv_source);
+        // Huntress: the effect carries its own talent validator
+        UnitCreateEffectUnit(lv_source, "RhyAlHuntressCooldownReduce", lv_source);
+    }
+
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void libHRHY_gt_RhyAlDamageRecorder_Init () {
+    libHRHY_gt_RhyAlDamageRecorder = TriggerCreate("libHRHY_gt_RhyAlDamageRecorder_Func");
+    TriggerAddEventUnitDamaged(libHRHY_gt_RhyAlDamageRecorder, null, c_unitDamageTypeAny, c_unitDamageEither, null);
+}
+
+//--------------------------------------------------------------------------------------------------
+// Trigger: RhyAlTakedown
+//--------------------------------------------------------------------------------------------------
+bool libHRHY_gt_RhyAlTakedown_Func (bool testConds, bool runActions) {
+    // Variable Declarations
+    int lv_player;
+    int lv_killedPlayer;
+    unit lv_hero;
+    int lv_role;
+    int lv_stacks;
+    int lv_kept;
+
+    // Variable Initialization
+    lv_player = libGame_gf_HeroParticipatedInTakedownKillingPlayer();
+    lv_killedPlayer = libGame_gf_HeroParticipatedInTakedownKilledPlayer();
+
+    // Actions
+    if (!runActions) {
+        return true;
+    }
+
+    if ((lv_player < 1) || (lv_player > libCore_gv_bALMaxPlayers)) {
+        return true;
+    }
+
+    lv_hero = libGame_gv_players[lv_player].lv_heroUnit;
+    if ((lv_hero == null) || (UnitGetType(lv_hero) != "HeroRhyAl")) {
+        return true;
+    }
+
+    // Trial of Stone (validated in data)
+    UnitCreateEffectUnit(lv_hero, "RhyAlTakedownSet", lv_hero);
+
+    // Thirsty Hunter / Slaughter: bonus by the victim's role (the switches validate the talents)
+    if ((lv_killedPlayer >= 1) && (lv_killedPlayer <= libCore_gv_bALMaxPlayers)) {
+        lv_role = libGame_gv_players[lv_killedPlayer].lv_heroData.lv_expandedRole;
+        if ((lv_role == c_expandedRoleTank) || (lv_role == c_expandedRoleBruiser)) {
+            UnitCreateEffectUnit(lv_hero, "RhyAlThirstyHunterTankSet", lv_hero);
+        }
+        else if ((lv_role == c_expandedRoleHealer) || (lv_role == c_expandedRoleSupport)) {
+            UnitCreateEffectUnit(lv_hero, "RhyAlThirstyHunterSupportSet", lv_hero);
+        }
+        else {
+            UnitCreateEffectUnit(lv_hero, "RhyAlThirstyHunterAssassinSet", lv_hero);
+        }
+    }
+
+    // Phases Blade quest: keep the highest stack count reached at a takedown
+    if ((PlayerHasTalent(lv_player, "RhyAlPhasesBlade") == true)) {
+        lv_stacks = UnitBehaviorCount(lv_hero, "RhyAlPhasesBladeStack");
+        lv_kept = FixedToInt(UnitGetTokenCount(lv_hero, "RhyAlPhasesBladeQuestToken"));
+        if ((lv_stacks > lv_kept)) {
+            libGame_gf_ModifyTokenCount((lv_stacks - lv_kept), "RhyAlPhasesBladeQuestToken", lv_hero);
+        }
+    }
+
+    return true;
+}
+
+//--------------------------------------------------------------------------------------------------
+void libHRHY_gt_RhyAlTakedown_Init () {
+    libHRHY_gt_RhyAlTakedown = TriggerCreate("libHRHY_gt_RhyAlTakedown_Func");
+    libGame_gf_HeroParticipatedInTakedown(libHRHY_gt_RhyAlTakedown);
+}
+
+void libHRHY_InitTriggers () {
+    libHRHY_gt_RhyAlDamageRecorder_Init();
+    libHRHY_gt_RhyAlTakedown_Init();
+}
+
+//--------------------------------------------------------------------------------------------------
+// Library Initialization
+//--------------------------------------------------------------------------------------------------
+bool libHRHY_InitLib_completed = false;
+
+void libHRHY_InitLib () {
+    if (libHRHY_InitLib_completed) {
+        return;
+    }
+
+    libHRHY_InitLib_completed = true;
+
+    libHRHY_InitLibraries();
+    libHRHY_InitVariables();
+    libHRHY_InitTriggers();
+}
