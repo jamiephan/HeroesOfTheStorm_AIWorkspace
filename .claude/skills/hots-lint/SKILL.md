@@ -19,10 +19,20 @@ Run it from `D:\heroes-assets`. The tool reads the work mod plus the indexed `mo
 - **Strings**: every `CButton` and `CHero` has its Name string. Every `<d ref>` in the mod's `gamestrings.txt` points at an existing entry and a field that's actually set.
 - **Galaxy**: `InitializerFunction`/`DestructionFunction` name an existing function. A `lib<ID>_InitLib` has a matching `<CGame id="Dflt"><TriggerLibs Id="<ID>"/>`. Effect and behavior ids passed to `TriggerAddEventPlayerEffectUsed` / `TriggerAddEventUnitBehaviorChange` exist.
 
+## What it can't see
+
+Lint proves that references resolve, and nothing about behaviour in game: **0 errors does not mean it works.** Verify these yourself, or by in-game test (`trymode-modding` section 4, A/B isolation):
+
+- **Sound registration and playback.** In a map, a CSound outside the map's own `GameData/SoundData.xml` never registers (`trymode-modding` section 1). Lint also can't tell whether a sound file plays (`hots-assets` → AUDIO.md).
+- **Paths inside `.m3` files.** Texture paths baked into a model or effect aren't read. Cross-check them against the deployed `Assets/Textures/` (`hots-assets` → M3.md).
+- **Model-space orientation.** Facing, and where `Ref_` attachment bones sit (`hots-assets` → M3.md).
+- **Effect offset direction.** A sign error on an effect or mover offset (a dash that goes backwards or ignores the cursor) is still a valid reference.
+- **Whether actor events fire.** An event wired to a message that never arrives resolves cleanly.
+
 ## Working the results
 
 Fix ERRORs first, then rerun until the error count is 0. Treat WARNs case by case: missing hero UI images are expected until you have art.
 
-**Blizzard's own data has dead references.** Linting an untouched copy of `heromods/alarak.stormmod` gives 27 errors, left behind by removed talents (Sustaining Power, Cycle of Discord), a missing knockback behavior, and missing VO entries. When your mod started as a copy of an existing one, lint that original copy too. Errors that also appear there aren't yours, so don't "fix" them by inventing entries.
+**Blizzard's own data has dead references.** Linting an untouched copy of `heromods/alarak.stormmod` gives 27 errors, left behind by removed talents (Sustaining Power, Cycle of Discord), a missing knockback behavior, and missing VO entries. When your mod started as a copy of an existing one, lint that original copy too. Errors that also appear there aren't yours, so don't "fix" them by inventing entries. The Try Mode map has its own baseline (`trymode-modding` section 1).
 
 The work mod has to be its own folder **outside `mods/`**. Both rules from `CLAUDE.md` still apply: `mods/` is read-only, and the lint target is the only thing you edit.

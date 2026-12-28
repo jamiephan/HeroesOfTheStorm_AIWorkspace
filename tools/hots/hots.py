@@ -129,8 +129,8 @@ def mod_catalog_files(moddir):
                 f = os.path.normpath(os.path.join(sd, *p.replace("\\", "/").lower().split("/")))
                 if not os.path.isfile(f):
                     missing.append(p)
-                elif f not in files:
-                    files.append(f)
+                elif os.path.normcase(f) not in {os.path.normcase(os.path.normpath(x)) for x in files}:
+                    files.append(f)   # case-insensitive: work mods may use mixed-case folder names
         except ET.ParseError:
             pass
     return files, missing

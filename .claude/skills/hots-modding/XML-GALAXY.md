@@ -8,7 +8,7 @@ A catalog file is `<Catalog>` with one child per **entry**. The element name is 
 
 - **Same id + same catalog in a later mod = merge.** Fields override, and array elements append. This is how a mod patches shared entries without copying them. For example, Alarak's `configdata.xml` adds `<CConfig id="Config"><MountArray .../></CConfig>`, and its `gamedata.xml` adds `<CGame id="Dflt"><TriggerLibs Id="HALA"/></CGame>`.
 - `parent="X"`: inherit every field from entry X, then override.
-- `default="1"`: a template entry. It applies to entries of that class, or acts as an abstract parent. In defaults, `##id##` is replaced by the inheriting entry's id. For example, `CHero default` sets `<Unit value="Hero##id##"/>`, so `CHero id="Alarak"` resolves to the unit `HeroAlarak` without saying so.
+- `default="1"`: a template entry. Without an `id` it applies to **every** entry of that class; with one it acts as an abstract parent. In defaults, `##id##` is replaced by the inheriting entry's id. For example, `CHero default` sets `<Unit value="Hero##id##"/>`, so `CHero id="Alarak"` resolves to the unit `HeroAlarak` without saying so; the core `CActorSound` default sets `<Sound value="##id##"/>`. Struct types carry defaults too (core `SSoundAsset` sets `FacialGroup="Default"`). When an entry behaves unexpectedly, check the defaults for its class first.
 - `removed="1"` on an indexed element removes an inherited element: `<On index="0" removed="1"/>`.
 - Arrays: `<Flags index="Name" value="1"/>` sets a named flag. `<AbilArray Link="..."/>` appends.
 
@@ -39,7 +39,13 @@ CSkin / CModel / CTexture (in <hero>skindata/) ─ skins and tints via ModelMacr
 
 Effect chains are where the logic lives: `CEffectSet` (run several), `CEffectSwitch` (branch on a validator), `CEffectEnumArea` (search an area and apply to each hit), `CEffectCreatePersistent` (delayed or periodic), `CEffectLaunchMissile`, `CEffectDamage`, `CEffectApplyBehavior` / `CEffectRemoveBehavior`, `CEffectModifyUnit`, `CEffectCreateUnit` (`SpawnUnit`). **Validators** (`CValidatorCombine`, `CValidatorPlayerTalent`, `CValidatorUnitCompareBehaviorCount`, ...) gate effects, talents and tooltips. **Accumulators** compute scaling values. A talent usually works by having a validator check `CValidatorPlayerTalent` somewhere along the ability's effect chain.
 
-Actor `On` events: `Terms` is the trigger message plus semicolon-separated conditions, for example `Abil.AlarakDiscordStrike.SourceCastStart`, `Effect.<id>.Start`, `WeaponStart.*.AttackStart; IsStatus AttackOrder 3`. `Send` is the actor message (`AnimPlay`, `Create`, `Destroy`, `StatusSet`, `TimerSet`).
+Point targeting and movement, the two places custom abilities most often go wrong:
+
+- **Clamped point ability** (dash or blink to the cursor without first walking into range): on the `CAbilEffectTarget` set `Range` (max), `MinimumRange`, `CursorRangeFlags index="ClampMin"` and `index="ClampMax"` to `1`, and `Flags index="RangeUseCasterRadius" value="0"`. Pattern: `HeroGenericSelfTeleportAbility`.
+- **`CEffectCreatePersistent` offsets** run along the vector `OffsetVectorStartLocation` → `OffsetVectorEndLocation` (End defaults to the target point), and **-Y points toward End**: `DeckardLorenadoLaunchPersistent` (Start `OriginPoint`, `Y="-22"`) travels to the target. When Start and End are the same point (Start `TargetPoint` with the default End), the direction is undefined and the effect goes the wrong way. Use Start `CasterPoint`, End `TargetPoint` to offset along the cast direction.
+- **Self-dash**: a `CEffectLaunchMissile` with no `AmmoUnit` launches the caster itself (Lunara's pattern; `TwilightDuskStepLaunch` in `HeroesOfTheStorm_TryMode2.0/(10)trymemode.stormmap/base.stormdata/Mods/GameData/Twilight/TwilightData.xml`).
+
+Actor `On` events (`Terms` = trigger message plus `;` conditions, `Send` = actor message) and the FX, targeting-guide and sound actors they create: [ACTORS.md](ACTORS.md).
 
 ### Strings (`gamestrings.txt`)
 
